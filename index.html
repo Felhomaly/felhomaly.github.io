@@ -3,614 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><defs><linearGradient id='g'><stop offset='0' stop-color='%23fde68a'/><stop offset='.5' stop-color='%23fbbf24'/><stop offset='1' stop-color='%2310b981'/></linearGradient></defs><rect x='3' y='17' width='34' height='20' rx='3' fill='%23141920' stroke='%23fbbf24' stroke-opacity='.5'/><g transform='rotate(-16 5 16)'><rect x='3' y='8' width='34' height='7' rx='1.5' fill='url(%23g)'/><path d='M9 8h4l-4 7H5zM19 8h4l-4 7h-4zM29 8h4l-4 7h-4z' fill='%230b0d10'/></g><rect x='3' y='17' width='34' height='6' fill='url(%23g)'/><path d='M7 17h4l-4 6H3zM17 17h4l-4 6h-4zM27 17h4l-4 6h-4z' fill='%230b0d10'/></svg>">
-<title>Bosszúállók: Doomsday – kritika | Félhomály</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Félhomály – filmes és fandom magazin</title>
+<meta name="description" content="Félhomály: szigorú, elemző filmkritikák 2026 filmjeiről, háttérrel, képregényes párhuzamokkal és teóriákkal.">
+<link rel="canonical" href="https://felhomaly.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Félhomály">
+<meta property="og:title" content="Félhomály – filmes és fandom magazin"><meta property="og:description" content="Félhomály: szigorú, elemző filmkritikák 2026 filmjeiről, háttérrel, képregényes párhuzamokkal és teóriákkal."><meta property="og:image" content="https://felhomaly.github.io/images/doom-hero.jpg">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><defs><linearGradient id='g'><stop offset='0' stop-color='%23fde68a'/><stop offset='.5' stop-color='%23fbbf24'/><stop offset='1' stop-color='%2310b981'/></linearGradient></defs><rect x='3' y='17' width='34' height='20' rx='3' fill='%23141920' stroke='%23fbbf24' stroke-opacity='.5'/><g transform='rotate(-16 5 16)'><rect x='3' y='9' width='34' height='7' rx='1.5' fill='url(%23g)'/></g><path d='M9 28h14M9 32h9' stroke='%2310b981' stroke-width='1.6' stroke-linecap='round'/></svg>">
+<link rel="alternate" type="application/rss+xml" title="Félhomály – kritikák" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#0b0d10; --card:#131720; --line:#232a36; --ink:#e5e7eb; --mute:#9ca3af;
-  --emerald:#10b981; --emerald-soft:#34d399; --gold:#d97706; --gold-soft:#fbbf24;
-  --head:"Space Grotesk",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
-  --max:1240px; --measure:680px; color-scheme:dark;
-}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:var(--emerald-soft)}
-h1,h2,h3,figcaption,button,nav,.meta{font-family:var(--head)}
-button{font:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px;border-radius:4px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="stylesheet" href="assets/felhomaly.css">
 </head>
 <body>
-
-<style>
-#progress{position:fixed;inset:0 0 auto 0;height:3px;z-index:60;background:linear-gradient(90deg,var(--emerald),var(--gold-soft));transform-origin:0 50%;transform:scaleX(0)}
-</style>
-<div id="progress" aria-hidden="true"></div>
-
-<style>
-.site{position:sticky;top:0;z-index:50;background:rgba(11,13,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.site-in{max-width:var(--max);margin:auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:28px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
-.brand .mark{flex:none;overflow:visible}
-.mark .arm{transform-origin:6.2px 16.2px;transform:rotate(-16deg);transition:transform .18s cubic-bezier(.6,0,.9,.4)}
-.brand:hover .mark .arm{transform:rotate(0deg)}
-.brand .mark .arm{animation:clap 1.1s .5s backwards}
-@keyframes clap{0%{transform:rotate(-16deg)}45%{transform:rotate(-26deg)}62%{transform:rotate(1.5deg)}70%{transform:rotate(0)}100%{transform:rotate(-16deg)}}
-@media (prefers-reduced-motion:reduce){.brand .mark .arm{animation:none}}
-.brand .wm{font:600 15px/1 var(--head);letter-spacing:.32em;text-transform:uppercase;padding-left:.1em;position:relative;top:1px}
-.brand .wm::after{content:"";display:block;height:1px;margin-top:6px;background:linear-gradient(90deg,var(--emerald),var(--gold) 40%,transparent);opacity:.7;transform-origin:left;transform:scaleX(.42);transition:transform .5s ease}
-.brand:hover .wm::after{transform:scaleX(1)}
-.site nav{display:flex;gap:22px;font-size:15px;overflow-x:auto;scrollbar-width:none}
-.site nav a{color:var(--mute);text-decoration:none;white-space:nowrap;padding:8px 0}
-.site nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px var(--emerald)}
-.site nav a:hover{color:var(--ink)}
-@media(max-width:640px){.site nav{display:none}}
-.foot-brand{display:inline-flex;align-items:center;gap:10px}.foot-brand b{letter-spacing:.28em;font-weight:600}
-</style>
-<header class="site">
-  <div class="site-in">
-    <a class="brand" href="#top" aria-label="Félhomály – főoldal">
-      <svg class="mark" width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
-                <defs>
-          <linearGradient id="lg1G" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6f1e7"/><stop offset=".7" stop-color="#efe3c4"/><stop offset="1" stop-color="#e8b85a"/></linearGradient>
-          <linearGradient id="lg1S" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
-          <g id="lg1St" fill="url(#lg1G)"><path d="M2 0h4.2l-4 6h-4.2z"/><path d="M10 0h4.2l-4 6h-4.2z"/><path d="M18 0h4.2l-4 6h-4.2z"/><path d="M26 0h4.2l-4 6h-4.2z"/><path d="M34 0h4.2l-4 6h-4.2z"/><path d="M42 0h4.2l-4 6h-4.2z"/></g>
-        </defs>
-        <rect x="4" y="17" width="32" height="19" rx="2.6" fill="#141920" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
-        <svg x="4" y="17" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" fill="#0b0d10"/><use href="#lg1St" transform="translate(-1 0)"/></svg>
-        <path d="M9 28.5h13M9 32h8" stroke="#10b981" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/>
-        <rect x="4" y="17" width="32" height="19" rx="2.6" fill="url(#lg1S)"/>
-        <g class="arm">
-          <svg x="4" y="9.5" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" rx="1.2" fill="#0b0d10"/><use href="#lg1St" transform="translate(3 0)"/></svg>
-          <rect x="4" y="9.5" width="32" height="6" rx="1.2" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
-        </g>
-        <circle cx="6.2" cy="16.2" r="1.5" fill="#fde68a"/>
-      </svg>
-      <span class="wm">Félhomály</span>
-    </a>
-    <nav aria-label="Rovatok">
-      <a href="#top" aria-current="page">Kritikák</a>
-      <a href="#hova-tovabb">Teóriák</a>
-      <a href="#hickman-tortenete-a-russo-testverek-olvasataban">Képregény</a>
-      <a href="#tovabbi">Hamarosan</a>
-    </nav>
-  </div>
-</header>
-
-<style>
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero-art{position:absolute;inset:0;margin:0}
-.hero-art svg,.hero-art img{width:100%;height:100%;object-fit:cover;display:block}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,13,16,.2) 0%,rgba(11,13,16,.6) 50%,var(--bg) 100%),linear-gradient(90deg,rgba(11,13,16,.75) 0%,rgba(11,13,16,0) 65%)}
-.hero-in{position:relative;z-index:1;max-width:var(--max);margin:auto;padding:clamp(130px,20vw,250px) 20px 0;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px 40px;align-items:end}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.tag{font:600 13px/1 var(--head);padding:7px 11px;border-radius:999px;background:rgba(16,185,129,.14);color:var(--emerald-soft);border:1px solid rgba(16,185,129,.35);text-decoration:none}
-.tag.gold{background:rgba(217,119,6,.14);color:var(--gold-soft);border-color:rgba(217,119,6,.4)}
-.hero h1{font-size:clamp(38px,6.4vw,76px);line-height:1.02;margin:0 0 18px;letter-spacing:-.025em;font-weight:700;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.5)}
-.deck{font-size:clamp(18px,2vw,22px);line-height:1.5;color:#d1d5db;max-width:720px;margin:0;font-style:italic}
-.verdict{background:rgba(19,23,32,.92);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45);align-self:end}
-.verdict svg{width:120px;height:120px;display:block;margin:0 auto 10px}
-.verdict .ring{transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)}
-.verdict .lbl{font:600 13px var(--head);color:var(--mute)}
-.verdict .word{font:700 17px/1.3 var(--head);color:var(--gold-soft);margin-top:2px}
-.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding:18px 0 44px}
-.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#07090c;border:1px solid var(--line)}
-.meta b{color:var(--ink);font-weight:600}
-.meta .credit{margin-left:auto;font-size:12.5px}
-.hero>.ph-hint{position:absolute;top:70px;right:16px;z-index:2;margin:0;max-width:300px;text-align:right;font:12.5px/1.4 var(--head);color:var(--mute)}
-.has-img .ph-hint,.has-img .ph{display:none}
-@media(max-width:760px){.ph-hint{display:none}}
-@media(max-width:760px){.hero-in{grid-template-columns:1fr}.verdict{display:flex;align-items:center;gap:16px;text-align:left;padding:14px 18px}.verdict svg{width:84px;height:84px;margin:0}.meta .credit{margin-left:0}}
-</style>
-<header class="hero" id="top">
-    <figure class="hero-art" data-img="hero" aria-hidden="true">
-    <svg viewBox="0 0 2100 900" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <radialGradient id="hA" cx=".38" cy=".42" r=".65"><stop offset="0" stop-color="#6ee7b7"/><stop offset=".45" stop-color="#059669"/><stop offset="1" stop-color="#022c22"/></radialGradient>
-        <radialGradient id="hB" cx=".6" cy=".4" r=".65"><stop offset="0" stop-color="#fde68a"/><stop offset=".45" stop-color="#d97706"/><stop offset="1" stop-color="#3b1d04"/></radialGradient>
-        <radialGradient id="glow"><stop offset="0" stop-color="#fff7d6" stop-opacity=".95"/><stop offset=".3" stop-color="#fbbf24" stop-opacity=".45"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
-        <radialGradient id="neb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#10b981" stop-opacity=".22"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
-        <clipPath id="cA"><circle cx="1190" cy="430" r="300"/></clipPath>
-      </defs>
-      <rect width="2100" height="900" fill="#07090c"/>
-      <ellipse cx="900" cy="300" rx="700" ry="380" fill="url(#neb)"/>
-      <g id="stars" fill="#fff"></g>
-      <circle cx="1190" cy="430" r="300" fill="url(#hA)"/>
-      <circle cx="1510" cy="430" r="300" fill="url(#hB)"/>
-      <circle cx="1510" cy="430" r="300" fill="url(#hA)" clip-path="url(#cA)" opacity=".55"/>
-      <ellipse cx="1350" cy="430" rx="70" ry="300" fill="url(#glow)"/>
-      <g fill="none" stroke-linecap="round">
-        <path d="M1350 120c-30 120 30 220 0 310s-28 200 0 310" stroke="#fff7d6" stroke-width="3" opacity=".9"/>
-        <path d="M500 760c400-120 1100-120 1500 40" stroke="#fbbf24" stroke-width="1.2" opacity=".35"/>
-        <path d="M420 700c460-170 1200-170 1600 60" stroke="#34d399" stroke-width="1" opacity=".3"/>
-      </g>
-    </svg>
-  </figure>
-  
-  <div class="hero-in">
-    <div class="hero-main">
-      <div class="tags"><a class="tag" href="#top">Kritika</a><a class="tag" href="#top">Marvel-moziuniverzum</a><a class="tag gold" href="#hova-tovabb">Teóriák</a></div>
-      <h1>Bosszúállók: Doomsday</h1>
-      <p class="deck">Egy túlélő film, amelynek a gonoszát kirúgták, mégis kiküzdötte magát a romok közül. Szigorú, rajongói elfogultságtól megtisztított kritika háttérrel, képregényes párhuzamokkal és a folytatás nyomaival.</p>
-    </div>
-    <aside class="verdict" aria-label="Ítélet: 7,2 a 10-ből">
-      <svg viewBox="0 0 120 120" aria-hidden="true">
-        <defs><linearGradient id="vg"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#fbbf24"/></linearGradient></defs>
-        <circle cx="60" cy="60" r="52" fill="none" stroke="#232a36" stroke-width="9"/>
-        <circle class="ring" cx="60" cy="60" r="52" fill="none" stroke="url(#vg)" stroke-width="9" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="326.7" stroke-dashoffset="91.5"/>
-        <text x="60" y="66" text-anchor="middle" fill="#e5e7eb" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="32">7,2</text>
-        <text x="60" y="86" text-anchor="middle" fill="#9ca3af" font-family="Space Grotesk, sans-serif" font-size="12">/ 10</text>
-      </svg>
-      <div><div class="lbl">A mi ítéletünk</div><div class="word">Erős, túlélő film</div></div>
-    </aside>
-    <div class="meta"><span class="avatar" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 40 40" aria-hidden="true">
-                <defs>
-          <linearGradient id="lg2G" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6f1e7"/><stop offset=".7" stop-color="#efe3c4"/><stop offset="1" stop-color="#e8b85a"/></linearGradient>
-          <linearGradient id="lg2S" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
-          <g id="lg2St" fill="url(#lg2G)"><path d="M2 0h4.2l-4 6h-4.2z"/><path d="M10 0h4.2l-4 6h-4.2z"/><path d="M18 0h4.2l-4 6h-4.2z"/><path d="M26 0h4.2l-4 6h-4.2z"/><path d="M34 0h4.2l-4 6h-4.2z"/><path d="M42 0h4.2l-4 6h-4.2z"/></g>
-        </defs>
-        <rect x="4" y="17" width="32" height="19" rx="2.6" fill="#141920" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
-        <svg x="4" y="17" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" fill="#0b0d10"/><use href="#lg2St" transform="translate(-1 0)"/></svg>
-        <path d="M9 28.5h13M9 32h8" stroke="#10b981" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/>
-        <rect x="4" y="17" width="32" height="19" rx="2.6" fill="url(#lg2S)"/>
-        <g class="arm">
-          <svg x="4" y="9.5" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" rx="1.2" fill="#0b0d10"/><use href="#lg2St" transform="translate(3 0)"/></svg>
-          <rect x="4" y="9.5" width="32" height="6" rx="1.2" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
-        </g>
-        <circle cx="6.2" cy="16.2" r="1.5" fill="#fde68a"/>
-      </svg></span><span><b>A Félhomály kritikusa</b></span><span>2026. december 22.</span><span id="readtime">kb. 20 perc olvasás</span><span class="credit" data-credit="hero">Nyitókép: Félhomály-illusztráció</span></div>
-  </div>
-</header>
-
-<style>
-.wrap{max-width:var(--max);margin:auto;padding:48px 20px 40px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px}
-.toc{position:sticky;top:96px;align-self:start;font:14px/1.4 var(--head)}
-.toc h2{font-size:13px;color:var(--mute);margin:0 0 12px;font-weight:600}
-.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
-.toc a{display:block;padding:8px 0 8px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--mute);text-decoration:none}
-.toc a:hover{color:var(--ink)}
-.toc a.on{color:var(--ink);border-left-color:var(--emerald)}
-@media(max-width:980px){.wrap{grid-template-columns:1fr;gap:0}.toc{position:static;margin-bottom:28px}.toc ol{display:flex;gap:6px;overflow-x:auto;border:0;padding-bottom:6px}.toc a{border:1px solid var(--line);border-radius:999px;padding:8px 13px;white-space:nowrap;margin:0}.toc a.on{border-color:var(--emerald)}}
-article{max-width:var(--measure)}
-article>p:first-of-type::first-letter{float:left;font:700 4.1em/.82 var(--head);margin:.08em .1em 0 0;color:var(--emerald-soft)}
-article p{margin:0 0 1.15em}
-article h2{font-size:clamp(26px,3.2vw,36px);line-height:1.12;letter-spacing:-.015em;margin:2.2em 0 .7em;padding-top:.9em;border-top:1px solid var(--line)}
-article h3{font-size:21px;line-height:1.25;margin:1.9em 0 .55em;color:var(--gold-soft)}
-article strong{font-family:var(--head);font-weight:600;color:#fff}
-article em{font-style:italic}
-.pull{margin:2em 0;padding:4px 0 4px 26px;border-left:3px solid var(--gold)}
-.pull p{font:600 clamp(23px,2.6vw,29px)/1.3 var(--head);color:#fff;margin:0;letter-spacing:-.01em}
-.art{margin:2em 0}
-.art .frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#07090c}
-.art .frame svg,.art .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.art .art.wide .frame{aspect-ratio:21/9}
-.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 120%,rgba(16,185,129,.14),transparent 60%),radial-gradient(ellipse at 50% -20%,rgba(217,119,6,.1),transparent 55%),#07090c}
-.ph::before,.ph::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 14px,rgba(255,255,255,.07) 14px 26px)}
-.ph::before{top:8px}.ph::after{bottom:8px}
-.ph div{max-width:440px;font:15px/1.45 var(--head);color:#d1d5db}
-.ph b{display:block;font-size:12.5px;color:var(--gold-soft);font-weight:600;margin-bottom:6px}
-.ph code{display:block;margin-top:8px;font:12.5px ui-monospace,monospace;color:var(--mute)}
-.art figcaption .credit{display:block;font-size:12.5px;margin-top:2px}
-figcaption{font-size:14px;color:var(--mute);margin-top:10px;line-height:1.45}
-</style>
-<div class="wrap">
-  <nav class="toc" aria-label="Tartalomjegyzék">
-    <h2>Ebben a cikkben</h2>
-    <ol><li><a href="#egy-film-amelynek-a-gonoszat-kirugtak">Egy film, amelynek a gonoszát kirúgták</a></li><li><a href="#hickman-tortenete-a-russo-testverek-olvasataban">Hickman története a Russo-testvérek olvasatában</a></li><li><a href="#a-maszk-mogott-downey-doomja">A maszk mögött: Downey Doomja</a></li><li><a href="#steve-rogers-a-film-iranytuje">Steve Rogers, a film iránytűje</a></li><li><a href="#amikor-ket-vilag-osszeutkozik-latvany-es-akcio">Amikor két világ összeütközik: látvány és akció</a></li><li><a href="#ahol-a-film-megbotlik">Ahol a film megbotlik</a></li><li><a href="#negyven-szazalek-egymilliard-dollar">Negyven százalék, egymilliárd dollár</a></li><li><a href="#a-vegso-szo-7-2-10">A végső szó: 7,2/10</a></li><li><a href="#hova-tovabb">Hova tovább?</a></li><li><a href="#forrasok">Források</a></li></ol>
-  </nav>
-  <article id="article">
-<style>
-.timeline,.stats,.chalk{margin:2.2em 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
-.timeline>figcaption,.stats>figcaption,.chalk>figcaption{font:600 19px var(--head);color:var(--ink);margin:0 0 18px}
-.timeline>figcaption span,.stats>figcaption span{display:block;font:400 14px var(--head);color:var(--mute);margin-top:4px}
-.timeline ol{list-style:none;margin:0;padding:0 0 0 22px;position:relative}
-.timeline ol::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--emerald),var(--gold))}
-.timeline li{position:relative}
-.timeline li::before{content:"";position:absolute;left:-22px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--emerald)}
-.timeline li:nth-child(4)::before{border-color:#ef4444;background:#ef4444}
-.tl-item{display:grid;gap:3px;width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:12px 12px 12px 6px;border-radius:10px;min-height:44px}
-.tl-item:hover{background:rgba(255,255,255,.03)}
-.tl-item time{font-weight:700;color:var(--emerald-soft);font-size:14px}
-.tl-what{font:16px/1.45 var(--serif)}
-.tl-meant{font-size:14px;color:var(--gold-soft);max-height:0;overflow:hidden;opacity:0;transition:max-height .35s,opacity .35s}
-.tl-item[aria-expanded=true] .tl-meant{max-height:60px;opacity:1}
-.vs{display:grid;gap:18px}
-.vs-row{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
-.vs-label{font:600 15px var(--head);padding-top:8px}
-.bar{position:relative;background:#0e1219;border:1px solid var(--line);border-radius:10px;padding:8px 10px 9px;overflow:hidden;font-family:var(--head)}
-.bar i{position:absolute;inset:0 auto 0 0;width:0;transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
-.stats.go .bar i{width:var(--w)}
-.bar.crit i{background:linear-gradient(90deg,rgba(239,68,68,.35),rgba(239,68,68,.15))}
-.bar.aud i{background:linear-gradient(90deg,rgba(16,185,129,.45),rgba(16,185,129,.18))}
-.bar b,.bar small{position:relative;display:block}
-.bar b{font-size:18px}
-.bar small{font-size:12.5px;color:var(--mute);line-height:1.35}
-.bar.empty{opacity:.45}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
-.tile{background:#0e1219;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-family:var(--head)}
-.tile span{display:block;font-size:13px;color:var(--mute)}
-.tile strong{display:block;font-size:30px;line-height:1.15;color:var(--gold-soft)}
-.tile small{font-size:13px;color:var(--mute)}
-.legend{display:flex;align-items:center;gap:8px;margin-top:14px;font:13px var(--head);color:var(--mute)}
-.k{width:12px;height:12px;border-radius:3px;display:inline-block}.k.crit{background:#ef4444}.k.aud{background:var(--emerald);margin-left:10px}
-@media(max-width:600px){.vs-row{grid-template-columns:1fr 1fr}.vs-label{grid-column:1/-1;padding:0}.tiles{grid-template-columns:1fr}}
-.chalk{background:#132119;border-color:#1f3a2c}
-.board{font-family:"Space Grotesk",sans-serif;background:repeating-linear-gradient(0deg,rgba(255,255,255,.015) 0 2px,transparent 2px 4px),#16271e;border-radius:10px;padding:20px;border:6px solid #3b2a17}
-.eq{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.13)}
-.eq .lbl{font-size:14px;color:#a7c4b5}
-.eq .num{font-size:clamp(24px,4vw,34px);color:#f3f4f6;letter-spacing:.02em;font-weight:500}
-.eq .ok{color:#6ee7b7}.eq .bad{color:#fca5a5}
-.eq u{text-decoration:none;border-radius:6px;padding:0 3px;transition:background .3s,box-shadow .3s}
-.board.reveal .ok u{background:rgba(16,185,129,.25);box-shadow:0 0 0 2px #10b981}
-.board.reveal .bad u{background:rgba(239,68,68,.25);box-shadow:0 0 0 2px #ef4444}
-.chalk-btn{margin-top:16px;background:#f3f4f6;color:#0b0d10;border:0;border-radius:999px;padding:11px 18px;font-weight:600;min-height:44px}
-.chalk-note{margin:14px 0 0;font:16px/1.55 var(--serif);color:#d1fae5}
-.spoiler{position:relative;margin-top:.5em}
-.spoiler-body{filter:blur(9px);user-select:none;pointer-events:none;max-height:820px;overflow:hidden;transition:filter .6s}
-.spoiler.open .spoiler-body{filter:none;user-select:auto;pointer-events:auto;max-height:none}
-.spoiler-gate{position:sticky;top:120px;z-index:2;margin:0 auto -150px;max-width:460px;text-align:center;background:rgba(19,23,32,.95);border:1px solid var(--gold);border-radius:16px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.spoiler-gate p{margin:0 0 14px;font:16px/1.5 var(--head)}
-.spoiler-gate button{background:var(--gold);color:#0b0d10;border:0;border-radius:999px;padding:12px 20px;font-weight:700;min-height:44px}
-.spoiler.open .spoiler-gate{display:none}
-.sources{display:grid;gap:10px}
-.sources details{background:var(--card);border:1px solid var(--line);border-radius:12px}
-.sources summary{cursor:pointer;padding:14px 18px;font:600 16px var(--head);display:flex;justify-content:space-between;align-items:center;min-height:44px}
-.sources summary span{font-size:13px;color:var(--mute);background:#0e1219;border-radius:999px;padding:3px 9px}
-.sources ul{margin:0;padding:0 18px 14px 36px;font:15px/1.5 var(--head)}
-.sources li{margin:6px 0}
-</style>
-<p>Kezdem egy vallomással: rajongóként ültem be. Amikor a sötét vásznon először felcsillant a vasmaszk, ugyanúgy végigfutott a hideg a hátamon, mint 2019 tavaszán, amikor Amerika Kapitány felemelte Thor kalapácsát. Ha csak a szívemre hallgatnék, a <em>Doomsday</em> tökéletes film volna: abból a ritka fajtából, amelynél az ember még a stáblista alatt a következő vetítést szervezi.</p>
-<p>Csakhogy egy kritika nem szerelmeslevél. Úgyhogy ebből a rajongói tökéletességből tudatosan lefaragtam mindazt, amit a szív tesz hozzá: Steve visszatérésének örömét, a nagy összefogás nosztalgiáját, Downey arcának puszta varázsát. Ami maradt, az a 7,2. Ennyit ér a <em>Doomsday</em> annak, aki ismeri a hátteret, de nem könnyezik meg minden ismerős jelmezt. Ez nem kevés. Sőt, ha azt nézem, honnan indult ez a film, kifejezetten jó.</p><blockquote class="pull"><p>„Egy kritika nem szerelmeslevél.”</p></blockquote>
-<p>Ez a film ugyanis nem tiszta lapról indult, hanem romok közül. És itt válik el az utam az amerikai nagylapok kritikusainak többségétől. Ők a Marvel elmúlt öt évének minden bűnét erre az egy filmre akasztják: a Disney kapkodását, a futószalagon gyártott tartalmat, a Kang-ügyet, a fáradt előzményeket. Én azt kérdezem, amit egy kritikusnak először kellene kérdeznie: mit hozott ki a film abból, amit kapott? A válaszom: többet, mint bárki joggal remélhette. Ahol pedig megbotlik, ott nem fogom elhallgatni. De csak a saját botlásait rovom fel neki.</p>
-<h2 id="egy-film-amelynek-a-gonoszat-kirugtak">Egy film, amelynek a gonoszát kirúgták</h2>
-<p>Képzeljünk el egy építkezést, ahol félig állnak már a falak, amikor elszállítják a téglák felét, kirúgják a tervezőt, és egy éjszaka alatt kiemelik a tartóoszlopot. A <em>Doomsday</em> nagyjából ilyen körülmények között kezdett épülni. Aki ezt elfelejti, amikor ítéletet mond, az valójában nem erről a filmről ír, hanem egy olyanról, amely sosem készülhetett el.</p>
-<p>A Multiverzum-saga eredetileg egyetlen névre volt felfűzve: Kangéra. Jonathan Majors azért kapta meg a szerepet, hogy ő legyen az új Thanos, és a Marvel két éven át, a <em>Loki</em> két évadában és a <em>Quantumaniában</em> rakta le az alapjait. Ez a terv nem a <em>Doomsday</em> alkotóin múlt. Három csapás döntötte romba, egymás után.</p>
-<p><strong>Az első a mohoság volt.</strong> Az Endgame után a Disney a streamingháború lázában egyszerre tömte a mozikat és a Disney+-t Marvel-tartalommal. Évente több film, több sorozat, gyakran kész forgatókönyv nélkül, utólag foltozgatva. Bob Iger, amikor visszatért a cég élére, maga ismerte el, hogy a mennyiség felhígította a minőséget. Ritka pillanat ez: egy vezérigazgató kimondja, amit a közönség addigra már rég megszavazott a pénztárcájával.</p>
-<p><strong>A második Kang bukása volt.</strong> A <em>Quantumania</em>, a nagy gonosz első igazi mozis bemutatkozása, elhasalt, a <em>The Marvels</em> pedig az MCU legkisebb bevételű filmje lett. 2023 decemberében, Majors elítélése után a Marvel megvált a színésztől, és a saga tartóoszlopa egyetlen nap alatt kidőlt.</p>
-<p><strong>A harmadik az újratervezés kényszere volt.</strong> A 2023-as író- és színészsztrájk mindent hónapokkal tolt hátrébb. A forgatókönyvet Michael Waldrontól Stephen McFeely vette át, visszahívták a Russo-testvéreket, 2024 júliusában pedig a San Diegó-i Comic-Con színpadán bejelentették, hogy Robert Downey Jr. visszatér. Csak épp nem Tony Starkként.</p>
-<figure class="timeline" aria-label="A Kang-krízis kronológiája"><figcaption>A Kang-krízis kronológiája, 2022–2025 <span>Kattints egy állomásra: mit jelentett a <em>Doomsdaynek</em>?</span></figcaption><ol><li><button class="tl-item" aria-expanded="false"><time>2022. július</time><span class="tl-what">Bejelentik a <em>The Kang Dynasty</em> és a <em>Secret Wars</em> című filmeket</span><span class="tl-meant">→ A saga Kangre épül</span></button></li><li><button class="tl-item" aria-expanded="false"><time>2023. február</time><span class="tl-what">A <em>Quantumania</em> gyengén teljesít</span><span class="tl-meant">→ A főgonosz már a bevezetőjénél sérül</span></button></li><li><button class="tl-item" aria-expanded="false"><time>2023</time><span class="tl-what">Sztrájk, Iger beismeri a túltermelést, a <em>The Marvels</em> bukik</span><span class="tl-meant">→ A Marvel-márka meggyengül</span></button></li><li><button class="tl-item" aria-expanded="false"><time>2023. december</time><span class="tl-what">A Marvel megválik Majorstól</span><span class="tl-meant">→ Kang kiesik, két év felépítése gazdátlan</span></button></li><li><button class="tl-item" aria-expanded="false"><time>2024</time><span class="tl-what">McFeely átveszi a forgatókönyvet, visszatérnek a Russo-testvérek</span><span class="tl-meant">→ Újratervezés félig kész alapra</span></button></li><li><button class="tl-item" aria-expanded="false"><time>2024. július</time><span class="tl-what">A cím <em>Doomsday</em> lesz, Downey Doomként tér vissza</span><span class="tl-meant">→ Új főgonosz előkészítés nélkül</span></button></li><li><button class="tl-item" aria-expanded="false"><time>2025</time><span class="tl-what">A bemutató 2026 májusáról decemberre csúszik</span><span class="tl-meant">→ Több idő, ugyanaz a kényszerpálya</span></button></li></ol></figure>
-<p>A feladat tehát valahogy így szólt: cseréld le a gonoszt, akit két évig építettek, egy olyanra, akit senki sem készített elő. Szedd össze a sorozatokban és filmekben szanaszét hagyott multiverzumos szálakat. És hozd vissza azt a közönséget, amely valahol a <em>The Marvels</em> és a <em>Quantumania</em> között csendben kisomfordált a teremből. Őszintén szólva nem cseréltem volna az írókkal.</p>
-<p>Mindez nem felmentés, hanem mérce. Ha egy film rendezőcserén, menet közbeni átírásokon vagy egy botrányon át jut el a vetítővászonig, a kritika rendszerint figyelembe veszi, milyen körülmények között született. A Marvel-filmektől ezt a méltányosságot valamiért rendre megtagadják.</p>
-<h2 id="hickman-tortenete-a-russo-testverek-olvasataban">Hickman története a Russo-testvérek olvasatában</h2>
-<p>Akinek otthon egy polcnyi Marvel-képregény porosodik, az a <em>Doomsday</em> első negyedórájában tudja, honnan fúj a szél. Ez a film Jonathan Hickman 2012 és 2015 közötti Bosszúállók-futásának, a <em>Time Runs Outnak</em> és a 2015-ös <em>Secret Warsnak</em> a mozis olvasata. Hickman nem csupán ihletforrás volt: két és fél évvel a bemutató előtt elolvasta a forgatókönyvet, tanácsokkal látta el az alkotókat, és a stáblistán külön köszönetet kapott. A Marvel még soha nem került ilyen közel egy konkrét képregényes történetívhez. A kritikák többségében ez egy odavetett mellékmondat. Szerintem viszont ez a kulcs az egészhez.</p>
-<p>Hickman története ugyanis nem a megszokott világmentő kaland. Nála a multiverzum haldoklik: univerzumok ütköznek, és ha két Föld ugyanabba a térbe sodródik, az egyiknek pusztulnia kell, különben mindkettő odavan. Az angol eredeti ezt incursionnek nevezi, a magyar MCU pedig a <em>Doctor Strange az őrület multiverzumában</em> szinkronja óta térfúziónak. A kérdés itt nem az, hogy a hősök le tudják-e győzni a gonoszt, hanem hogy hajlandók-e eltörölni egy másik világot, benne milliárdnyi ártatlannal, hogy a sajátjukat megmentsék. A <em>Time Runs Out</em> arról szól, hogyan bomlik fel a Bosszúállók közössége, amikor erre a kérdésre nincs jó válasz. A végén pedig Doom az, aki a romokból összetákolja, ami menthető, és istenként telepszik a Battleworld trónjára.</p><figure class="art wide" data-img="incursion">
-<div class="frame"><svg viewBox="0 0 1050 450" role="img" aria-label="Illusztráció: két egymásba forduló világ fényvarrattal">
-<defs><radialGradient id="iA" cx=".4" cy=".4"><stop offset="0" stop-color="#6ee7b7"/><stop offset=".5" stop-color="#047857"/><stop offset="1" stop-color="#022c22"/></radialGradient>
-<radialGradient id="iB" cx=".6" cy=".4"><stop offset="0" stop-color="#fde68a"/><stop offset=".5" stop-color="#b45309"/><stop offset="1" stop-color="#3b1d04"/></radialGradient>
-<linearGradient id="iS" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0"/><stop offset=".5" stop-color="#fff7d6"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
-<clipPath id="iC"><circle cx="455" cy="225" r="175"/></clipPath>
-<radialGradient id="iN"><stop offset="0" stop-color="#10b981" stop-opacity=".18"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient></defs>
-<rect width="1050" height="450" fill="#07090c"/><ellipse cx="300" cy="120" rx="420" ry="220" fill="url(#iN)"/>
-<g fill="#fff" opacity=".45" transform="scale(1.3 1)"><circle cx="40" cy="40" r="1"/><circle cx="130" cy="330" r="1.4"/><circle cx="300" cy="30" r="1"/><circle cx="520" cy="380" r="1.2"/><circle cx="700" cy="60" r="1.5"/><circle cx="760" cy="300" r="1"/><circle cx="460" cy="90" r="0.9"/><circle cx="90" cy="180" r="1"/><circle cx="640" cy="160" r="1.1"/><circle cx="220" cy="410" r="1"/><circle cx="590" cy="250" r="0.8"/><circle cx="350" cy="200" r="0.7"/></g>
-<circle cx="455" cy="225" r="175" fill="url(#iA)"/><circle cx="595" cy="225" r="175" fill="url(#iB)"/>
-<g clip-path="url(#iC)"><circle cx="595" cy="225" r="175" fill="#fff7d6" opacity=".16"/></g>
-<rect x="510" y="30" width="30" height="390" fill="url(#iS)"/>
-<path d="M525 20v410" stroke="#fff7d6" stroke-width="1.6" opacity=".7"/>
-<g fill="#fde68a" opacity=".8"><circle cx="560" cy="120" r="2"/><circle cx="498" cy="300" r="1.6"/><circle cx="545" cy="360" r="1.4"/><circle cx="505" cy="90" r="1.2"/></g>
-</svg></div>
-<figcaption>A térfúzió: két Föld ugyanabba a térbe sodródik, és csak az egyik maradhat meg.<span class="credit" data-credit="incursion">Illusztráció: Félhomály</span></figcaption></figure>
-<p>A film ezt a gerincet emelte át: a térfúziókat, a fogyó Földeket, a hősök közti erkölcsi törést, és Doomot a középpontban. Mire a történet igazán beindul, már csak három Föld maradt, és onnantól minden döntésért fizetni kell. A Marvel-filmek között ez ritka luxus: a tét nem az, hogy nyer-e a csapat, hanem az, hogy mit hajlandó feladni a győzelemért.</p>
-<p>Persze a vetítővászon nem képregénypolc. Hickman három évet és több tucat füzetet kapott erre a felvezetésre, Doom mögött pedig hatvanévnyi képregényes múlt tornyosult. A Russo-testvéreknek két és fél óra jutott, meg egy Doom, akit a közönség most lát először. A Battleworld pedig már nem ebben, hanem a következő filmben vár ránk. A <em>Doomsday</em> tehát nem a <em>Secret Wars</em>, hanem a <em>Time Runs Out</em> mozis megfelelője, és ebben a szerepben meglepő hűséggel őrzi az alapmű lelkét: Hickman kétségbeesését, a morális kompromisszum súlyát és azt a szorongó érzést, hogy az idő tényleg fogy.</p>
-<p>Ebből az is következik, hogyan érdemes nézni. Ezeket a filmeket sosem külön néztük. A <em>Végtelen háború</em> és a <em>Végjáték</em> egyetlen történet két fele volt, és az előbbit sem azért tartjuk az MCU egyik csúcsának, mert bármit is lezárt volna. A <em>Doomsday</em> egy könyvsorozat-adaptáció középső kötete. Aki önálló filmként kér rajta számon befejezést, az olyan, mint aki <em>A Gyűrűk Ura: A két torony</em> végén azon háborodik fel, hogy Frodó még mindig messze jár a Végzet Hegyétől.</p>
-<h2 id="a-maszk-mogott-downey-doomja">A maszk mögött: Downey Doomja</h2>
-<p>A <em>Doomsday</em> legnagyobb kockázata Doom volt, és legnagyobb diadala is ő lett. A kritikákban újra meg újra felbukkan az érv, hogy Doomot nem építették fel, ezért nem lehet igazi fenyegetés. Papíron ez kifogástalan logika. A moziban viszont eszembe sem jutott. És ahogy utána végigolvastam a nézői véleményeket és a lehúzó kritikák sorait, kiderült, hogy nem csak nekem: még a film legszigorúbb bírálói közül is sokan Downey Doomját tartják a film legjobb elemének. Az a kifogás, amely nem a vetítés alatt, hanem utólag, az íróasztalnál születik meg, nem a filmről szól. Hanem egy elméletről: arról, hogyan kellene működnie egy filmnek.</p><figure class="art" data-img="doomPortrait">
-<div class="frame"><svg viewBox="0 0 800 450" role="img" aria-label="Illusztráció: megrepedt fémlemez, a résein smaragd fény szivárog át">
-<defs><linearGradient id="dM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b5563"/><stop offset=".5" stop-color="#1f2937"/><stop offset="1" stop-color="#0b0f14"/></linearGradient>
-<radialGradient id="dG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#34d399" stop-opacity=".55"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
-<filter id="dB"><feGaussianBlur stdDeviation="6"/></filter></defs>
-<rect width="800" height="450" fill="#06080b"/>
-<ellipse cx="400" cy="225" rx="330" ry="210" fill="url(#dG)"/>
-<g stroke="#111827" stroke-width="2">
-<path d="M250 70h300l40 60v190l-40 60H250l-40-60V130z" fill="url(#dM)"/>
-<path d="M210 220h380" stroke="#374151"/>
-</g>
-<g fill="none" stroke="#9ca3af" stroke-opacity=".35"><path d="M262 86h276M262 364h276"/></g>
-<g fill="#10b981" opacity=".25"><circle cx="232" cy="130" r="3"/><circle cx="568" cy="130" r="3"/><circle cx="232" cy="320" r="3"/><circle cx="568" cy="320" r="3"/></g>
-<path d="M418 70l-22 70 30 30-38 60 26 40-30 60 18 50" fill="none" stroke="#34d399" stroke-width="10" filter="url(#dB)" opacity=".9"/>
-<path d="M418 70l-22 70 30 30-38 60 26 40-30 60 18 50" fill="none" stroke="#d1fae5" stroke-width="2.4"/>
-<path d="M426 170l60 -24M388 230l-70 18M414 270l58 30" stroke="#a7f3d0" stroke-width="1.4" opacity=".7"/>
-<g fill="#fde68a"><circle cx="330" cy="196" r="3"/><circle cx="470" cy="196" r="3"/></g>
-</svg></div>
-<figcaption>Robert Downey Jr. Doctor Doom szerepében: hideg, visszafogott, türelmes.<span class="credit" data-credit="doomPortrait">Illusztráció: Félhomály</span></figcaption></figure>
-<p>Thanosnak valóban kellett hat év. Ő a nagyközönség számára ismeretlen figura volt, a mitológiáját a semmiből kellett felépíteni. Doom másfajta gonosz. Az ereje nem az előzményeiben rejlik, hanem a jelenlétében. A képregényben is ez a lényege: nem történet, hanem tekintély. Büszke, zárkózott uralkodó, aki rendíthetetlenül hiszi, hogy egyedül ő képes rendet tenni a világban, és hogy ehhez minden joga megvan. Ezt nem tíz filmen át kell felvezetni, hanem az első jelenetében kell érezni. És érezni lehet.</p><blockquote class="pull"><p>„Doom nem történet, hanem tekintély.”</p></blockquote>
-<p>Downey pedig, minden baljós jóslat ellenére, nem Tony Starkot játssza vasmaszkban. Ahol Stark hangos, ironikus és nyughatatlan volt, ott Doom hideg, visszafogott és türelmes. A fenyegetést nem kiabálásból építi, hanem abból, hogy alig kell felemelnie a hangját. És itt jön a csavar: a közös múlt, amelyet sokan olcsó trükknek bélyegeztek, a filmben új réteggel gazdagítja a figurát. Tizenegy éven át ismertük ezt az arcot, és épp ez a kontraszt teszi nyugtalanítóvá, amit most látunk.</p>
-<p>Amikor 2024 júliusában a Comic-Con színpadán lehullott a maszk, fél internet azt harsogta, hogy a Marvel végképp kifogyott az ötletekből. Ma úgy tűnik, ez volt a Kang-ügy utáni legokosabb döntés. A kiesett gonosz helyére olyan színész kellett, akit a közönség első pillantásra komolyan vesz, és akinek puszta jelenléte magában hordozza az MCU egész történetét. Nem tudnék más színészt mondani, aki ezt ilyen rövid idő alatt el tudta volna érni.</p>
-<p>A kritikusoknak egy dologban persze igazuk van: Doom háttere tényleg vékony. Latveria, a Reed Richardsszal vívott évtizedes rivalizálás és a motivációinak mélysége alig kapnak teret, a film pedig többször párbeszéddel pótolja, amit egy hosszabb előkészítés megmutathatott volna. Ez valódi hiány. Csak éppen a Kang-ügy számlájára írandó, nem Downeyéra és nem a Russo-testvérekére. A karakter ráadásul kétrészes ívre van szabva: ha a képregényből indulunk ki, Doom igazi arca csak a <em>Secret Warsban</em> mutatkozik meg.</p>
-<h2 id="steve-rogers-a-film-iranytuje">Steve Rogers, a film iránytűje</h2>
-<p>Egy ekkora szereplőgárdánál mindig ott leselkedik a veszély, hogy a film szétesik egymás mellé dobált jelenetekre, amelyeket csak a közös ellenség tart össze. Láttunk már ilyet, nem is egyszer. A <em>Doomsday</em> azért kerüli el ezt a csapdát, mert van gerince, és ez a gerinc Steve Rogers.</p><figure class="art" data-img="steveRogers">
-<div class="frame"><svg viewBox="0 0 800 450" role="img" aria-label="Illusztráció: arany iránytű a sötétben, a tű egyenesen előre mutat">
-<defs><radialGradient id="sG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
-<linearGradient id="sN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#d97706"/></linearGradient></defs>
-<rect width="800" height="450" fill="#07090c"/><ellipse cx="400" cy="225" rx="300" ry="200" fill="url(#sG)"/>
-<g fill="#fff" opacity=".35"><circle cx="40" cy="40" r="1"/><circle cx="130" cy="330" r="1.4"/><circle cx="300" cy="30" r="1"/><circle cx="520" cy="380" r="1.2"/><circle cx="700" cy="60" r="1.5"/><circle cx="760" cy="300" r="1"/><circle cx="460" cy="90" r="0.9"/><circle cx="90" cy="180" r="1"/><circle cx="640" cy="160" r="1.1"/><circle cx="220" cy="410" r="1"/><circle cx="590" cy="250" r="0.8"/><circle cx="350" cy="200" r="0.7"/></g>
-<circle cx="400" cy="225" r="160" fill="#0d1218" stroke="#10b981" stroke-width="4"/>
-<circle cx="400" cy="225" r="140" fill="none" stroke="#232a36" stroke-width="2"/>
-<g stroke="#9ca3af" stroke-width="2" opacity=".6"><line x1="400" y1="85" x2="400" y2="97" transform="rotate(0 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(15 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(30 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(45 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(60 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(75 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(90 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(105 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(120 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(135 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(150 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(165 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(180 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(195 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(210 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(225 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(240 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(255 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(270 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(285 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(300 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(315 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(330 400 225)"/><line x1="400" y1="85" x2="400" y2="97" transform="rotate(345 400 225)"/></g>
-<g stroke="#e5e7eb" stroke-width="3"><line x1="400" y1="85" x2="400" y2="107" transform="rotate(0 400 225)"/><line x1="400" y1="85" x2="400" y2="107" transform="rotate(90 400 225)"/><line x1="400" y1="85" x2="400" y2="107" transform="rotate(180 400 225)"/><line x1="400" y1="85" x2="400" y2="107" transform="rotate(270 400 225)"/></g>
-<g font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700" fill="#9ca3af" text-anchor="middle"><text x="400" y="128" fill="#fbbf24">É</text><text x="400" y="338">D</text><text x="505" y="232">K</text><text x="295" y="232">Ny</text></g>
-<path d="M400 112l18 113-18 12-18-12z" fill="url(#sN)"/><path d="M400 338l18-113-18-12-18 12z" fill="#374151"/>
-<circle cx="400" cy="225" r="9" fill="#e5e7eb"/><circle cx="400" cy="225" r="4" fill="#0b0d10"/>
-</svg></div>
-<figcaption>Chris Evans visszatér Steve Rogersként, a film erkölcsi iránytűjeként.<span class="credit" data-credit="steveRogers">Illusztráció: Félhomály</span></figcaption></figure>
-<p>Chris Evans visszatérése nem vendégszereplés, és nem is egy kikacsintós nosztalgiapillanat az előzeteshez. Ő a film erkölcsi iránytűje. Hickman alapkérdését, hogy meddig mehet el egy hős a saját világáért, senki sem testesíti meg jobban nála: a képregényben is Steve az, aki nem hajlandó belenyugodni, hogy egy másik világ feláldozható. A film láthatóan az ő nagy ívét készíti elő a <em>Secret Warsra</em>, és ezt méltósággal teszi. Nem elhasználja a karaktert, hanem visszaadja a súlyát.</p>
-<p>Thor esete külön öröm. Hemsworth éveken át azt kapta, hogy a figurája poénforrás legyen, a <em>Szerelem és mennydörgés</em> pedig már-már paródiává silányította. Itt visszakapja a súlyt, a gyászt, a fáradtságot. Ez nem apróság: azt jelzi, hogy a Russo-testvérek ugyanúgy értik ezeket a hősöket, mint a <em>Végtelen háború</em> idején, és képesek rendbe tenni, amit mások összekuszaltak.</p>
-<p>Florence Pugh Yelenája a <em>Thunderbolts*</em> lendületét viszi tovább, és a film legemberibb pillanatai közül sok tőle vagy Steve-től származik. Ez fontosabb, mint elsőre hinnénk. Egy lezárásnak nemcsak búcsút kell vennie a régiektől, hanem át is kell adnia a stafétát. A <em>Doomsday</em> ezt jobban csinálja, mint annak idején a <em>Végjáték</em>, ahol az újak inkább csak díszletként álldogáltak a háttérben.</p>
-<p>A méretnek viszont ára van. A film az MCU szereplőinek nagyjából a felét felvonultatja, és közülük többen jó, ha egy-két jelenetet kapnak. Tom Hiddleston Lokija és Sebastian Stan Buckyja ennél jóval többet érdemelt volna. Loki esetében ez különösen fáj, hiszen a sorozata az egész multiverzumos mitológia alapköve, az ő útja vezetett idáig. Ez nem a kényszer szülte hiba, hanem elhibázott súlyozás. A <em>Végtelen háborúban</em> is maradtak fontos figurák pár percnyi szereppel, és ott a folytatás tette rendbe a mérleget. Itt is erre számítok. A pontszámban azonban ez a hiány is benne van.</p>
-<h2 id="amikor-ket-vilag-osszeutkozik-latvany-es-akcio">Amikor két világ összeütközik: látvány és akció</h2>
-<p>A <em>Végjáték</em> óta először éreztem úgy, hogy eseményfilmet nézek, és nem egy streamingsorozat felturbózott évadfináléját. A 2020-as évek Marveljének effektjei szálkává váltak a közönség szemében: túlhajszolt trükkstúdiók, az utolsó pillanatban átírt jelenetek és a <em>Quantumania</em> szürke, gumiszerű digitális világa, amely a Marvel-fáradtság jelképe lett. Ehhez képest a <em>Doomsday</em> látványa stabil, gondosan kidolgozott, és ami a legfontosabb, igazán nagy léptékű.</p>
-<p>A film legjobb vizuális ötlete maga a térfúzió: ahogy két világ lassan egymásba fordul. A képregényben is ez az egyik legikonikusabb kép, és itt végre megkapja azt a fizikai, gyomorszorító súlyt, amelytől elhisszük: ezen a vásznon tényleg világok halnak meg.</p>
-<p>A Russo-testvérek pedig ma is azok a rendezők, akik tudják, hogyan kell egy tucat szuperhőst egyetlen térben úgy mozgatni, hogy a néző mindig lássa, ki hol áll, és miért számít. A csaták áttekinthetők, a képességek okosan egészítik ki egymást, és a nagy jelenetek nem olvadnak össze egyetlen digitális zajjá. Ez ma, sajnos, nem magától értetődő.</p>
-<p>Több kritikus üres, mesterséges környezetekről ír, és ebben van igazság. A helyszínek gyakran néptelenek, a kozmikus pusztulást ritkán látjuk a hétköznapi emberek szemmagasságából, így a tét néha absztrakt marad. Csakhogy ez rendezési és forgatókönyvi döntés, nem technikai gyengeség. A trükkök a legjobb MCU-szintet hozzák, és aki ezt a filmet egy kalap alá veszi a <em>Quantumania</em> effektjeivel, az szerintem nem a vásznat nézte, hanem a saját előítéletét.</p>
-<h2 id="ahol-a-film-megbotlik">Ahol a film megbotlik</h2>
-<p>Eddig védelmembe vettem a filmet. Most jöjjön az, amiért mégsem kap magasabb pontszámot. A <em>Doomsdaynek</em> ugyanis vannak valódi hibái, csak többnyire nem azok, amelyeket a nagy kritikák felrónak neki.</p>
-<p><strong>A rohanó első felvonás.</strong> A térfúziók szabályai, a megmaradt Földek helyzete és a csapatok összeverődése túl gyorsan és túl sűrűn zúdul a nézőre. Én ismerem a hátteret, mégis néha kapaszkodnom kellett. Aki nem követte a sorozatokat, az első negyven percben könnyen elveszhet.</p>
-<p><strong>A magyarázkodás.</strong> Ahol hiányzik a felépítés, ott a film beszéddel tömi be a rést. Értem, honnan ered: a Kang-csere egyenes következménye. A nézőtéren ülve azonban ez nem mentő körülmény, hanem nehézkes jelenetek sora.</p>
-<p><strong>Az egyenlőtlen súlyozás.</strong> Néhány kulcsfigura, elsősorban Loki, jelen van, de nem kap saját ívet. Ez nem a kényszer, hanem a vágóasztal hibája.</p>
-<p><strong>A néptelen világok.</strong> A tét kozmikus, az emberi lépték azonban szinte teljesen hiányzik. A pusztulás ezért néha inkább látványosság, mint tragédia.</p>
-<p><strong>A félbehagyott ív.</strong> A film szerkezetéből fakad, hogy nem lezár, hanem előkészít. Ezt vállalta, és fentebb meg is védtem. Az igazsághoz azonban hozzátartozik, hogy a <em>Végtelen háború</em> ugyanebben a helyzetben erősebb, önmagában is kerek történetet tudott adni.</p>
-<p>Ezekért kap a film 7,2-t, és nem többet. Őszintén szólva viszont egyik sem olyan bűn, amelyért egy film negyven százalékos kritikai átlagot érdemelne.</p>
-<h2 id="negyven-szazalek-egymilliard-dollar">Negyven százalék, egymilliárd dollár</h2>
-<p>Rég láttam ilyen mély szakadékot a kritikusok és a közönség között. És minden tiszteletem ellenére úgy gondolom, ez többet árul el a kritikai mércéről, mint magáról a filmről.</p>
-<figure class="stats" aria-label="Kritikusok kontra közönség">
-<figcaption>Kritikusok kontra közönség <span>Adatok a bemutatót követő hétvégéről</span></figcaption>
-<div class="vs">
- <div class="vs-row"><div class="vs-label">Rotten Tomatoes</div>
-  <div class="bar crit"><i style="--w:40%"></i><b>kb. 40%</b><small>Tomatometer</small></div>
-  <div class="bar aud"><i style="--w:84%"></i><b>kb. 83–84%</b><small>Popcornmeter</small></div></div>
- <div class="vs-row"><div class="vs-label">Metacritic</div>
-  <div class="bar crit"><i style="--w:40%"></i><b>kb. 38–41</b><small>100-as skálán</small></div>
-  <div class="bar aud empty"><b>–</b></div></div>
- <div class="vs-row"><div class="vs-label">IMDb</div>
-  <div class="bar crit empty"><b>–</b></div>
-  <div class="bar aud"><i style="--w:75%"></i><b>7,5</b><small>a tömeges, kb. 9600 felesleges 1-es a sima átlagot kb. 7,2-re húzza le</small></div></div>
-</div>
-<div class="tiles">
- <div class="tile"><span>CinemaScore</span><strong>B</strong><small>közönségosztályzat</small></div>
- <div class="tile"><span>Nyitó hétvége</span><strong>kb. 977 M$</strong><small>világszerte, az USA-ban rekord</small></div>
-</div>
-<div class="legend"><span class="k crit"></span>Kritikusok <span class="k aud"></span>Közönség</div>
-</figure>
-<p>Az amerikai nagylapok kritikáit olvasva kirajzolódott egy minta, és nem az, amire elsőre gondolnánk. Ezek az emberek tájékozottak. Többen pontosan tudják, hogy a film Hickman képregényére épül, és hogy a Kang-terv romjain született. A baj nem a tudással van, hanem a kerettel, amelybe ezt a tudást beleszorítják.</p>
-<p>A Variety kritikája azzal nyit, hogy egyszer eljön a nap, amikor a szuperhősfilmek kimennek a divatból, majd előre kijelenti, hogy a rajongók imádni, a kritikusok utálni fogják. Ez nem a <em>Doomsdayről</em> szól, hanem a kritikus hangulatáról. A Rolling Stone a korábbi gyenge részek sorába állítja, mintha ugyanaz a kreatív kátyú volna, csak nagyobb költségvetéssel. Ez beállás egy előre megírt narratívába. A Hollywood Reporter a <em>Végjátékhoz</em> méri, és nélküle nem igazán tud mit kezdeni a filmmel. Csakhogy egy kétrészes lezárás első felét egy korábbi saga katartikus finisához mérni olyan, mintha a <em>Harry Potter és a Halál ereklyéi</em> első részén kérnénk számon a második rész csatáját és búcsúját. A Time pedig azt állítja, hogy Doom azért nem működik, mert nem építették fel, miközben a nézők és más kritikusok egybehangzóan épp az ellenkezőjét tapasztalták.</p>
-<p>A közös nevező az, hogy a Marvel elmúlt öt évét ítélik meg ebben az egyetlen filmben. A Disney vezetésének döntései, a túltermelés, a Kang-ügy, a gyenge előzmények és a lezárás kényszere egyetlen batyuként kerül a <em>Doomsday</em> hátára, ahelyett hogy valaki szétválogatná, mi a film saját hibája, és mi az örökség. És ezt nem a harmadvonal teszi, hanem a szakma legtekintélyesebb lapjai. A hazai cikkek, a Glamouré és a 444-é, még ennyi háttérismeretről sem tettek tanúbizonyságot.</p>
-<p>Hogy ez nem törvényszerű, azt maguk a kritikusok bizonyítják. A Techaeris szerzője szerint a kritikusoknak csak félig van igazuk, mert egy nosztalgiára épülő folytatáson nem lehet számonkérni, hogy nosztalgiára épül. Az AIPT képregényes stábja pedig pontosan abban a keretben ítéli meg a filmet, amelyben kell: látja a Kang-csere varratait, de érti, mit kellett összevarrni. Lehet tehát szigorúan és tisztességesen írni erről a filmről. Csak többnyire nem ez történt.</p>
-<h2 id="a-vegso-szo-7-2-10">A végső szó: 7,2/10</h2>
-<p>A <em>Doomsday</em> nem az a gondtalan, olajozottan futó blockbuster, amelyet ideális körülmények között kaphattunk volna. Ez egy túlélő film. Egy kirúgott gonosz, egy kapkodó stúdió és egy elfáradt közönség romjai közül küzdötte ki magát, és közben adott egy félelmetes Doomot, egy méltó Steve-ívet, egy újra komolyan vehető Thort, és a <em>Végjáték</em> óta a legigazibb eseményfilm-élményt. A zsúfoltság, a rohanó kezdés és a magyarázkodás valódi hibák, és le is vontam őket. A legtöbbjük számláját azonban nem a Russo-testvérek, hanem a burbanki irodák állították ki.</p>
-<p>A kritikusok és a nézők közti szakadék nem azt bizonyítja, hogy a közönség naiv. Azt bizonyítja, hogy a kritikusok jelentős része a franchise-t értékelte, nem ezt a filmet. Aki könyvsorozat-adaptációként nézi, egy kötetként a <em>Secret Wars</em> előtt, az pontosan azt kapja, amit egy ilyen kötettől remélhet. Helyenként többet is.</p>
-<p>A végső ítéletet persze úgyis a <em>Secret Wars</em> mondja ki, ahogy a <em>Végtelen háborút</em> is a <em>Végjáték</em> tette teljessé. Én januárban újra megnézem, és gyanítom, másodszorra kevésbé zavar majd a zsúfoltság, és több tűnik fel abból, amit most elnyelt a tempó. Ha pedig jövő decemberben a folytatás lezárja, amit ez a film megnyitott, a <em>Doomsday</em> utólag jobbnak fog látszani, mint ma.</p>
-<h2 id="hova-tovabb">Hova tovább?</h2><div class="spoiler" id="spoiler"><div class="spoiler-gate"><p><strong>Spoilerveszély.</strong> Ez a rész a film végét és a rajongói teóriákat tárgyalja.</p><button type="button" id="unspoil">Megmutatom, láttam a filmet</button></div><div class="spoiler-body" aria-hidden="true" inert>
-<p>A <em>Doomsday</em> nemcsak kérdéseket hagy maga után, hanem nyomokat is. A bemutató óta eltelt néhány napban a rajongók kockáról kockára szétszedték a filmet, és legalább öt olyan szál rajzolódott ki, amely a <em>Secret Wars</em> felé mutat. Ezek egyelőre teóriák, de egyik sem a levegőből kapott ötlet: mindegyik egy filmben elejtett részletre vagy a képregényes alapra támaszkodik.</p>
-<h3 id="hangya-halala-nem-biztos">Hangya halála nem biztos</h3>
-<p>Scott Langnek a film szerint magának kellett meghúznia a kart a tüzelő ágyúban, hogy a terv működjön, és meg is tette. Holttestet azonban nem látunk, a Marvelben pedig a holttest nélküli halál ritkán végleges. Scott ráadásul az a hős, aki egyszer már öt évet töltött a kvantumvilágban, miközben neki alig néhány óra telt el, és onnan tért vissza a <em>Végjátékban</em>. A legnépszerűbb teória szerint a lányának, Cassie-nek tett utolsó telefonhívása valójában rejtett utasítás volt: ha az univerzum összeomlik, Cassie bújjon el Kate Bishoppal és Kamala Khannal a kvantumvilágban. Az ő halálukat a film tényleg nem mutatja meg, és egy esetleges Ifjú Bosszúállók-csapat egészen más színben tüntetné fel Scott áldozatát.</p>
-<h3 id="thor-visszaterese-es-a-thor-corps">Thor visszatérése és a Thor Corps</h3>
-<p>Thor halála a film legsokkolóbb pillanata: Doom tróntermében az Odin-erővel feltöltött fegyverrel letépi Doom maszkját, döbbenten kimondja, hogy „Stark”, majd Doom csapása után az Odin-erő energiájává foszlik szét. A rajongók azonban észrevettek egy részletet. A halálos sebet kapott Thor nem visszavágni próbál, hanem szorosan megmarkolja a Stormbreakert, és szándékosan végigkeni a pengéjén a vérét. Egy népszerű teória szerint ez előre elkészített feltámadási terv: Thor a túlvilágon újra találkozik Jane-nel, Odinnal és Lokival, majd a képregényekből ismert Rune King Thorként tér vissza a visszavágóra God Emperor Doom ellen.</p><figure class="art" data-img="thorLoki">
-<div class="frame"><svg viewBox="0 0 800 450" role="img" aria-label="Illusztráció: arany villám hasítja ketté a sötét eget, a másik oldalon smaragd köd">
-<defs><linearGradient id="tS" x1="0" x2="1"><stop offset="0" stop-color="#1c1305"/><stop offset=".5" stop-color="#07090c"/><stop offset="1" stop-color="#03140d"/></linearGradient>
-<radialGradient id="tL" cx=".2" cy=".3" r=".6"><stop offset="0" stop-color="#fbbf24" stop-opacity=".3"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
-<radialGradient id="tR" cx=".8" cy=".7" r=".6"><stop offset="0" stop-color="#10b981" stop-opacity=".35"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
-<filter id="tB"><feGaussianBlur stdDeviation="7"/></filter></defs>
-<rect width="800" height="450" fill="url(#tS)"/><rect width="800" height="450" fill="url(#tL)"/><rect width="800" height="450" fill="url(#tR)"/>
-<g fill="none" stroke="#10b981" stroke-width="1.4" opacity=".45"><path d="M560 380c40-60 120-40 150-100s-20-120 40-170"/><path d="M520 420c60-80 150-50 190-130"/><path d="M600 440c30-40 90-30 120-80"/></g>
-<path d="M430 0L360 170h60L330 450l170-260h-70L500 0z" fill="#fbbf24" filter="url(#tB)" opacity=".6"/>
-<path d="M430 0L360 170h60L330 450l170-260h-70L500 0z" fill="#fde68a"/>
-<path d="M400 170l-120 70M450 190l120 40M380 300l-90 60" stroke="#fde68a" stroke-width="2" opacity=".55"/>
-</svg></div>
-<figcaption>Thor és Loki: mindkettejük sorsa a folytatás egyik kulcskérdése.<span class="credit" data-credit="thorLoki">Illusztráció: Félhomály</span></figcaption></figure>
-<p>A képregényekben ehhez kész minta is van. A Thor Corps a különböző világok és korok mennydörgő isteneinek szövetsége. Az eredeti felállásban Dargo Ktor, egy távoli jövőbeli Thor, Eric Masterson, a helyettes Thor, és Walt Simonson legendás alkotása, a saját Stormbreakerét forgató Beta Ray Bill fogott össze az idő uraként fellépő Zarrko ellen. Még beszédesebb, hogy Hickman <em>Secret Warsában</em> a Battleworld rendfenntartói éppen a Thorok: az elpusztult világok mennydörgő istenei, akik Doom törvényét őrzik. Ha a film Thort egy ilyen hadtesttel, akár asgardi társakkal hozza vissza, az nemcsak a karakter visszatérése lenne, hanem a képregény egyik legjobb ötletének megfordítása: Doom saját őrei fordulhatnának a zsarnok ellen.</p>
-<h3 id="steve-az-egyetlen-aki-emlekszik">Steve, az egyetlen, aki emlékszik</h3>
-<p>A film végén Doom új életet és új emlékeket ad a túlélő hősöknek. Steve az egyetlen kivétel. Doom szándékosan hagyja meg az emlékeit, hogy a Battleworld gladiátorarénáiban, Nomadként, minden nap tudja, hogy a fia, James meghalt, és a világa elveszett. Ez nem kiváltság, hanem büntetés. Steve ráadásul már nem méltó Mjölnirre, mióta Doom boszorkányai kicsikarták belőle a vallomást: legfeljebb annyit tudott, hogy Loki mentőakciójának következményei lehetnek, de így is belement.</p>
-<p>Pont ez a büntetés lehet Doom legnagyobb hibája. Hickman képregényében God Emperor Doom világa nem kívülről kezd összeomlani, hanem akkor, amikor a régi világok árnyai, a mentőtutajokon megmenekült túlélők felbukkannak a Battleworldön, és emlékeznek arra, ami előtte volt. Egy világot, amely a felejtésre épül, az emlékezés dönti meg. Steve a film erkölcsi iránytűje volt, a folytatásban pedig ő lehet az igazság egyetlen élő tanúja.</p><blockquote class="pull"><p>„Egy világot, amely a felejtésre épül, az emlékezés dönti meg.”</p></blockquote>
-<h3 id="loki-mesterterve">Loki mesterterve</h3>
-<p>Loki sorsa a filmben kegyetlen: Steve és Thor a TVA-n találják meg holtan, Doom kitépte a szívét. A kérdés mégis az, hogy mi történt előtte. A <em>Végjáték</em> újra mozikba került, bővített változatának stáblista utáni jelenetében Loki bekopog Steve és Peggy ajtaján, és azt mondja, tud nekik segíteni. Joe Russo szerint a <em>Doomsday</em> ebben a pillanatban született meg.</p>
-<p>Nehezen hihető, hogy Loki véletlenül menti át Steve-et és Peggyt éppen abba az univerzumba, ahol Doom él. Feltűnően sürgeti őket, hogy üljenek le, előre elbújik a TVA emberei elől, és úgy beszél velük, mintha pontosan tudná, mit kell mondania és mikor. Ugyanígy viselkedett a <em>Loki</em> második évadának fináléjában, amikor évszázadokon át élte újra és újra ugyanazt a pillanatot, amíg rá nem jött az egyetlen jó megoldásra, és a Világfa szívében az Idő Végén trónra nem ült. Minden jel arra utal, hogy ezt a jelenetet is számtalanszor lejátszotta már. Ha pedig így van, Loki halála sem feltétlenül kudarc, hanem egy sokkal hosszabb játszma egyik lépése, amelyet a Történetek Istene már akkor látott, amikor még senki más.</p>
-<h3 id="egy-kerekitesi-hiba-amely-vilagokat-pusztitott-e">Egy kerekítési hiba, amely világokat pusztított el</h3>
-<p>A film egyik legkönnyebben elsikló részlete egy táblai képlet. Doom vissza-visszatérő emlékképeiben, nem sokkal azelőtt, hogy a kísérlete megöli a feleségét, Valeriát és a fiát, Malachit, kétszer is látjuk, ahogy a 2,0024-es számot írja fel. Ez az elektron spinjének g-faktora, amelynek valódi értéke körülbelül 2,00231930436. Négy tizedesjegyre kerekítve 2,0023 jönne ki, Doom azonban felfelé kerekített. A rajongók szerint ez az apró eltérés túlbecsüli az elektron mágneses hatását, és túlterhelheti az elszigetelő mezőt. A gyanút erősíti, hogy Doom a filmben félig tréfásan maga ismeri be: az egyetemen Reed mindig többször is átellenőrizte a számításait, ő pedig csak tettette, mintha nem lenne rá szüksége.</p><figure class="art" data-img="chalkboard20024">
-<div class="frame"><svg viewBox="0 0 800 450" role="img" aria-label="Illusztráció: krétatábla, rajta a 2,002319 és a bekarikázott 2,0024">
-<defs><filter id="cR"><feTurbulence baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
-<rect width="800" height="450" fill="#2a1c0e"/><rect x="22" y="22" width="756" height="406" rx="6" fill="#173326"/>
-<rect x="22" y="22" width="756" height="406" rx="6" fill="#fff" filter="url(#cR)"/>
-<g fill="none" stroke="#e5e7eb" stroke-opacity=".08" stroke-width="30" stroke-linecap="round"><path d="M80 120c200-30 400 30 620-10"/><path d="M90 330c220 20 420-30 600 10"/></g>
-<g font-family="'Comic Sans MS','Segoe Print',cursive" fill="#f3f4f6">
-<text x="70" y="110" font-size="30" opacity=".9">μ = − g · (e / 2m) · S</text>
-<text x="70" y="190" font-size="40">g ≈ 2,002319304…</text>
-<text x="70" y="290" font-size="56" fill="#fecaca">g = 2,0024</text>
-<text x="470" y="290" font-size="30" fill="#a7f3d0">→ 2,0023 !</text>
-<text x="70" y="380" font-size="24" opacity=".7">kerekítés 4 tizedesre: 1 &lt; 5 → lefelé</text></g>
-<ellipse cx="340" cy="270" rx="44" ry="42" fill="none" stroke="#ef4444" stroke-width="4" transform="rotate(-8 340 270)"/>
-<path d="M392 262l60 10" stroke="#ef4444" stroke-width="3"/>
-<rect x="640" y="395" width="70" height="12" rx="3" fill="#f9fafb" opacity=".85"/>
-</svg></div>
-<figcaption>Doom krétatáblája: a 2,0024-es szám kétszer is feltűnik az emlékképekben.<span class="credit" data-credit="chalkboard20024">Illusztráció: Félhomály</span></figcaption></figure><figure class="chalk" aria-label="Tényellenőrzés: a 2,0024-es kerekítési hiba">
-<figcaption>Tényellenőrzés · krétatábla</figcaption>
-<div class="board">
- <div class="eq"><span class="lbl">Az elektron g-faktora</span><span class="num">2,00231930436…</span></div>
- <div class="eq"><span class="lbl">Helyesen, 4 tizedesjegyre</span><span class="num ok">2,002<u>3</u></span></div>
- <div class="eq"><span class="lbl">Doom a táblán, kétszer</span><span class="num bad">2,002<u>4</u></span></div>
- <button class="chalk-btn" type="button" aria-expanded="false">Mutasd, hol csúszott el</button>
- <p class="chalk-note" hidden>Az ötödik tizedesjegy 1, tehát lefelé kell kerekíteni. Doom felfelé kerekített: a rajongói számítás szerint az eltérés túlbecsüli az elektron mágneses hatását, és túlterhelheti az elszigetelő mezőt.</p>
-</div></figure>
-<p>Ha ez a teória igaz, akkor nem Steve és Peggy érkezése pusztította el Doom családját, hanem Doom saját hibája, Steve pedig legfeljebb a körülmények része volt. A rajongók többsége Reedtől várja, hogy rájöjjön erre a <em>Secret Warsban</em>. Én izgalmasabbnak tartanám, ha Tony tenné meg. Egy Stark-hajó ugyanis kimenekült egy pusztuló univerzumból, és könnyen lehet, hogy az utasát, egy Tony Starkot, nem érte el Doom felejtést hozó varázslata. Doom nem véletlenül dicsekedett azzal, hogy Starkok ezreit ölte meg. Ha valaki rájöhet arra, hogy a gonosz, aki az ő arcát viseli, egyszerűen elrontott egy képletet, akkor az egy másik Tony.</p>
-<p>Ez a fordulat a képregényolvasóknak ismerős, mert Doom lényegét érinti. Victor von Doom története egy számítási hibával kezdődött. Még egyetemista volt, amikor egy gépen dolgozott, amellyel az elhunyt anyja lelkét akarta elérni, és Reed Richards figyelmeztette, hogy a számításaiban hiba van. Doom gőgjében nem hallgatott rá. A gép felrobbant, megsebezte az arcát, kicsapták az egyetemről, és élete hátralévő részében Reedet hibáztatta a saját tévedéséért.</p>
-<p>Hickman <em>Secret Warsának</em> utolsó számában, amikor a két férfi végre szemtől szembe kerül, Reed megkérdezi, amit senki sem mert: jobban csinálta volna-e ő Doom hatalmával. Doom egy hosszú pillanatig hallgat, majd évtizedes gőgje egyetlen mondatra törik: „Igen. Átkozott legyél…” Ez az a beismerés, amelyet egy egész életen át halogatott, és amelyhez egy egész multiverzum pusztulása kellett.</p>
-<p>Doom inkább eltöröl egy univerzumot, mintsem beismerje, hogy tévedett. A gőgje nem a gyengesége, hanem a lényege, és éppen ezért lehet a veszte is. Ha a film Tonyt állítja Reed helyére, az nemcsak okos tükrözés lenne, hanem kegyetlen irónia: Doomot a saját arca leplezné le.</p>
-<h3 id="a-nagy-kep">A nagy kép</h3>
-<p>Ha ezek a szálak összefutnak, a <em>Secret Wars</em> nem egyszerűen egy második, még nagyobb csata lesz, hanem leleplezés: az a pillanat, amikor kiderül, hogy az istenként uralkodó Doom birodalma egyetlen be nem ismert hibára épült. És hogy a felejtésre épült világot azok döntik meg, akik emlékeznek.</p>
-</div></div><h2 id="forrasok">Források</h2><div class="sources"><details><summary>Kritikák <span>5</span></summary><ul><li><a href="https://editorial.rottentomatoes.com/article/avengers-doomsday-first-reviews/" rel="noopener">Rotten Tomatoes – első kritikák összefoglalója</a></li><li><a href="https://au.variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-43713/" rel="noopener">Variety – kritika</a></li><li><a href="https://time.com/article/2026/12/18/avengers-doomsday-waste-doom/" rel="noopener">TIME – Avengers: Doomsday Totally Wastes Doom</a></li><li><a href="https://aiptcomics.com/2026/12/21/avengers-doomsday-review-roundup/" rel="noopener">AIPT – stáb-kritikagyűjtemény</a></li><li><a href="https://techaeris.com/2026/12/17/avengers-doomsday-review/" rel="noopener">Techaeris – kritika</a></li></ul></details><details><summary>Háttér és gyártás <span>3</span></summary><ul><li><a href="https://bleedingcool.com/comics/rob-liefeld-believes-avengers-doomsday-is-not-from-a-comic-storyline/" rel="noopener">Bleeding Cool – Hickman és a film</a></li><li><a href="https://screenrant.com/avengers-doomsday-secret-wars-jonathan-hickman-marvel-comics-inolvement/" rel="noopener">Screen Rant – Hickman konzulensi szerepe</a></li><li><a href="https://en.wikipedia.org/wiki/Production_of_Avengers:_Doomsday_and_Avengers:_Secret_Wars" rel="noopener">Wikipedia – a két film gyártástörténete</a></li></ul></details><details><summary>A film vége és a teóriák <span>8</span></summary><ul><li><a href="https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-theory-predicts-that-thor-has-planned-his-own-resurrection/" rel="noopener">GamesRadar – Thor feltámadási teóriája</a></li><li><a href="https://www.cinemablend.com/movies/finally-get-paul-rudd-hint-before-doomsday" rel="noopener">CinemaBlend – Hangya és Cassie telefonhívása</a></li><li><a href="https://thesacredtimeline.com/guides/avengers-doomsday-ending-explained" rel="noopener">The Sacred Timeline – a film vége, Steve emlékei</a></li><li><a href="https://screenrant.com/avengers-doomsday-ending-explained/" rel="noopener">Screen Rant – Nomad és Doom terve</a></li><li><a href="https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/" rel="noopener">TheWrap – a menekülő Stark-hajó</a></li><li><a href="https://www.syfy.com/syfy-wire/joe-russo-says-avengers-doomsday-is-born-in-this-moment-from-avengers-endgame-encore" rel="noopener">SYFY – Joe Russo a Végjáték-jelenetről</a></li><li><a href="https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-may-have-hidden-a-major-doctor-doom-twist-in-plain-sight-what-it-means-for-secret-wars-a231634" rel="noopener">ComicBookMovie – a 2,0024-es kerekítési hiba</a></li><li><a href="https://consolepcgaming.com/avengers-doomsdays-reed-richards-clue-fuels-a-doctor-doom-theory/" rel="noopener">Console PC Gaming – Reed és Doom számításai</a></li></ul></details><details><summary>Képregényes háttér <span>3</span></summary><ul><li><a href="https://marvel.com/teams-and-groups/thor-corps" rel="noopener">Marvel.com – Thor Corps</a></li><li><a href="https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained" rel="noopener">Marvel.com – Secret Wars és a Battleworld</a></li><li><a href="https://bamsmackpow.com/posts/marvel-comics-dr-doom-admits-reed-richards-is-better-than-him-01htc0fzbx1x" rel="noopener">BamSmackPow – Doom beismerése a Secret Wars #9-ben</a></li></ul></details></div>
-  </article>
-</div>
-
-<style>
-.more{border-top:1px solid var(--line);background:#0d1015}
-.more-in{max-width:var(--max);margin:auto;padding:48px 20px 56px}
-.more h2{font-size:clamp(24px,3vw,32px);margin:0 0 6px;letter-spacing:-.01em}
-.more p.sub{color:var(--mute);margin:0 0 24px;font-family:var(--head);font-size:15px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;font-family:var(--head)}
-.card .thumb{aspect-ratio:16/9;background:radial-gradient(circle at 35% 50%,rgba(16,185,129,.35),transparent 45%),radial-gradient(circle at 65% 50%,rgba(217,119,6,.32),transparent 45%),#0e1219}
-.card .thumb.b{background:radial-gradient(circle at 50% 120%,rgba(251,191,36,.35),transparent 60%),#0e1219}
-.card .thumb.c{background:linear-gradient(135deg,rgba(16,185,129,.25),transparent 60%),#0e1219}
-.card div{padding:16px 18px 18px}
-.card small{color:var(--gold-soft);font-weight:600;font-size:13px}
-.card h3{margin:6px 0 0;font-size:18px;line-height:1.3;color:var(--ink)}
-</style>
-<section class="more" id="tovabbi" aria-labelledby="tovabbi-h">
-  <div class="more-in">
-    <h2 id="tovabbi-h">További cikkek</h2>
-    <p class="sub">A Félhomály első cikke. Ide kerülnek majd a következő kritikák és elemzések.</p>
-    <div class="cards">
-            <div class="card"><div class="thumb"></div><div><small>Hamarosan · Teória</small><h3>Hely a következő elemzésnek</h3></div></div>
-      <div class="card"><div class="thumb b"></div><div><small>Hamarosan · Képregény</small><h3>Hely a következő képregényes háttércikknek</h3></div></div>
-      <div class="card"><div class="thumb c"></div><div><small>Hamarosan · Kritika</small><h3>Hely a következő kritikának</h3></div></div>
-    </div>
-  </div>
-</section>
-
-<style>
-.foot{border-top:1px solid var(--line)}
-.foot-in{max-width:var(--max);margin:auto;padding:28px 20px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:14px var(--head);color:var(--mute)}
-.foot b{color:var(--ink)}
-</style>
-<footer class="foot"><div class="foot-in"><span class="foot-brand"><svg width="22" height="22" viewBox="0 0 40 40" aria-hidden="true">
-                <defs>
-          <linearGradient id="lg3G" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6f1e7"/><stop offset=".7" stop-color="#efe3c4"/><stop offset="1" stop-color="#e8b85a"/></linearGradient>
-          <linearGradient id="lg3S" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
-          <g id="lg3St" fill="url(#lg3G)"><path d="M2 0h4.2l-4 6h-4.2z"/><path d="M10 0h4.2l-4 6h-4.2z"/><path d="M18 0h4.2l-4 6h-4.2z"/><path d="M26 0h4.2l-4 6h-4.2z"/><path d="M34 0h4.2l-4 6h-4.2z"/><path d="M42 0h4.2l-4 6h-4.2z"/></g>
-        </defs>
-        <rect x="4" y="17" width="32" height="19" rx="2.6" fill="#141920" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
-        <svg x="4" y="17" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" fill="#0b0d10"/><use href="#lg3St" transform="translate(-1 0)"/></svg>
-        <path d="M9 28.5h13M9 32h8" stroke="#10b981" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/>
-        <rect x="4" y="17" width="32" height="19" rx="2.6" fill="url(#lg3S)"/>
-        <g class="arm">
-          <svg x="4" y="9.5" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" rx="1.2" fill="#0b0d10"/><use href="#lg3St" transform="translate(3 0)"/></svg>
-          <rect x="4" y="9.5" width="32" height="6" rx="1.2" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
-        </g>
-        <circle cx="6.2" cy="16.2" r="1.5" fill="#fde68a"/>
-      </svg><b>FÉLHOMÁLY</b> · filmes és fandom magazin</span><span>A filmek és képregények szereplői jogtulajdonosaik védjegyei. Az illusztrációk saját készítésűek.</span></div></footer>
-
-<script>
-{
-  /* =====================================================================
-     FILMKÉPEK – egyetlen helyen. Kulcs = a <figure data-img="..."> értéke.
-     src: a kép útvonala (alapból javasolt fájlnév az ./images mappában),
-     alt: helyettesítő szöveg, credit: forrásmegjelölés (csak felhasználási joggal
-     rendelkező kép, pl. hivatalos sajtóanyag). Ha a fájl nem tölthető be,
-     a sötét mozis helyőrző marad a kép pontos leírásával.
-     ===================================================================== */
-  const ARTICLE_IMAGES = {
-    hero:            {src: "./images/doom-hero.jpg",        pos: "62% 40%", alt: "Csuklyás, köpenyes alak smaragdzöld fényben, a Bosszúállók jelképe előtt", credit: "rajongói alkotás"},
-    incursion:       {src: "./images/incursion.jpg",        pos: "50% 40%", alt: "Egy idegen bolygó zuhan egy éjszakai város és egy vártorony fölé",          credit: "rajongói alkotás"},
-    doomPortrait:    {src: "./images/doom-portrait.jpg",    pos: "40% 45%", alt: "Doctor Doom vasmaszkja közelről, a résen át zöld szem néz",                   credit: "Marvel Studios, poszter"},
-    steveRogers:     {src: "./images/steve-rogers.jpg",     pos: "50% 30%", alt: "Steve Rogers hosszú hajjal és szakállal, éjszakai fényekben",                  credit: "Marvel Studios"},
-    thorLoki:        {src: "./images/thor-loki.jpg",        pos: "50% 30%", alt: "Thor és Loki, egymás mellé montírozva: Thor páncélban, Loki hosszú kabátban",                               credit: "Marvel Studios"},
-    chalkboard20024: {src: "./images/chalkboard-20024.jpg", pos: "45% 35%", alt: "Félhomályos jelenet krétatáblával, rajta a 2.0024", credit: "Félhomály-rekonstrukció a filmkocka alapján"}
-  };
-
-  const showImage = (fig, src, alt, credit) => {
-    const box = fig.querySelector('.frame') || fig;
-    let img = box.querySelector('img');
-    if (!img) { img = document.createElement('img'); img.decoding = 'async'; box.prepend(img); }
-    img.src = src; img.alt = alt || '';
-    const d0 = ARTICLE_IMAGES[fig.dataset.img]; if (d0 && d0.pos) img.style.objectPosition = d0.pos;
-    const svg = box.querySelector(':scope > svg'); if (svg) svg.style.display = 'none';
-    (fig.closest('.hero') || fig).classList.add('has-img');
-    const c = document.querySelector(`[data-credit="${fig.dataset.img}"]`);
-    if (c) { c.textContent = credit ? (fig.dataset.img === 'hero' ? 'Nyitókép: ' : 'Kép: ') + credit : ''; c.hidden = !credit; }
-  };
-  /* Csak akkor cseréljük a helyőrzőt, ha a fájl tényleg betölthető. */
-  document.querySelectorAll('figure[data-img]').forEach(fig => {
-    const d = ARTICLE_IMAGES[fig.dataset.img];
-    if (!d || !d.src) return;
-    const probe = new Image();
-    probe.onload = () => showImage(fig, d.src, d.alt, d.credit);
-    probe.src = d.src;
-  });
-
-
-  /* ---- Olvasási sáv ---- */
-  const bar = document.getElementById('progress');
-  const art = document.getElementById('article');
-  const onScroll = () => {
-    const r = art.getBoundingClientRect();
-    const total = r.height - innerHeight * .6;
-    const p = Math.min(1, Math.max(0, -r.top / total));
-    bar.style.transform = `scaleX(${p})`;
-  };
-  addEventListener('scroll', onScroll, {passive: true});
-  addEventListener('resize', onScroll);
-  onScroll();
-
-  /* ---- Csillagok a hero-illusztrációban (determinisztikus) ---- */
-  const stars = document.getElementById('stars');
-  let seed = 7, rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, s = '';
-  for (let i = 0; i < 160; i++) s += `<circle cx="${(rnd()*1600).toFixed(0)}" cy="${(rnd()*900).toFixed(0)}" r="${(rnd()*1.6+.3).toFixed(2)}" opacity="${(rnd()*.7+.2).toFixed(2)}"/>`;
-  stars.innerHTML = s;
-
-  /* ---- Ítélet-gyűrű animáció ---- */
-  const ring = document.querySelector('.verdict .ring');
-  const C = 326.7, target = C * (1 - .72);
-  ring.style.strokeDashoffset = C;
-  requestAnimationFrame(() => requestAnimationFrame(() => { ring.style.strokeDashoffset = target; }));
-
-  /* ---- Ragadós tartalomjegyzék: aktív fejezet ----
-     Az IntersectionObserver jelzi, ha egy fejezetcím áthalad a képernyő felső sávján;
-     ilyenkor az utolsó, már elhagyott címet jelöljük aktívnak. */
-  const links = [...document.querySelectorAll('.toc a')];
-  const heads = links.map(a => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
-  const narrow = matchMedia('(max-width:980px)');
-  let current = null;
-  const setActive = () => {
-    let id = null;
-    for (const h of heads) if (h.getBoundingClientRect().top < 160) id = h.id;
-    if (id === current) return;
-    current = id;
-    links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
-    const on = document.querySelector('.toc a.on');
-    if (on && narrow.matches) on.parentNode.parentNode.scrollTo({left: on.offsetLeft - 20, behavior: 'smooth'});
-  };
-  const tocObs = new IntersectionObserver(setActive, {rootMargin: '0px 0px -60% 0px', threshold: [0, 1]});
-  heads.forEach(h => tocObs.observe(h));
-  addEventListener('scroll', setActive, {passive: true});
-  setActive();
-
-  /* ---- Idővonal: kattintásra lenyílik ---- */
-  document.querySelectorAll('.tl-item').forEach(b => b.addEventListener('click', () => {
-    b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true');
-  }));
-
-  /* ---- Összehasonlító sávok: animáció belépéskor ---- */
-  const statObs = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('go'); statObs.unobserve(e.target); }
-  }), {threshold: .3});
-  document.querySelectorAll('.stats').forEach(el => statObs.observe(el));
-
-  /* ---- Krétatábla ---- */
-  const cb = document.querySelector('.chalk-btn');
-  if (cb) cb.addEventListener('click', () => {
-    const board = cb.closest('.board'), note = board.querySelector('.chalk-note');
-    const open = board.classList.toggle('reveal');
-    note.hidden = !open;
-    cb.setAttribute('aria-expanded', open);
-    cb.textContent = open ? 'Elrejtés' : 'Mutasd, hol csúszott el';
-  });
-
-  /* ---- Spoiler-pajzs (a döntés megmarad ebben a böngészőben) ---- */
-  const sp = document.getElementById('spoiler');
-  const openSpoiler = () => {
-    sp.classList.add('open');
-    const b = sp.querySelector('.spoiler-body');
-    b.removeAttribute('inert'); b.setAttribute('aria-hidden', 'false');
-  };
-  try { if (localStorage.getItem('felhomaly-spoiler-doomsday') === '1') openSpoiler(); } catch (e) {}
-  document.getElementById('unspoil').addEventListener('click', () => {
-    openSpoiler();
-    try { localStorage.setItem('felhomaly-spoiler-doomsday', '1'); } catch (e) {}
-  });
-}
-</script>
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<header class="site"><div class="site-in"><a class="brand" href="index.html" aria-label="Félhomály – főoldal"><svg class="mark" width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><defs>
+<linearGradient id="fl1G" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6f1e7"/><stop offset=".7" stop-color="#efe3c4"/><stop offset="1" stop-color="#e8b85a"/></linearGradient>
+<linearGradient id="fl1S" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<g id="fl1St" fill="url(#fl1G)"><path d="M2 0h4.2l-4 6h-4.2z"/><path d="M10 0h4.2l-4 6h-4.2z"/><path d="M18 0h4.2l-4 6h-4.2z"/><path d="M26 0h4.2l-4 6h-4.2z"/><path d="M34 0h4.2l-4 6h-4.2z"/><path d="M42 0h4.2l-4 6h-4.2z"/></g></defs>
+<rect x="4" y="17" width="32" height="19" rx="2.6" fill="#141920" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
+<svg x="4" y="17" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" fill="#0b0d10"/><use href="#fl1St" transform="translate(-1 0)"/></svg>
+<path d="M9 28.5h13M9 32h8" stroke="#10b981" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="4" y="17" width="32" height="19" rx="2.6" fill="url(#fl1S)"/>
+<g class="arm"><svg x="4" y="9.5" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" rx="1.2" fill="#0b0d10"/><use href="#fl1St" transform="translate(3 0)"/></svg>
+<rect x="4" y="9.5" width="32" height="6" rx="1.2" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/></g>
+<circle cx="6.2" cy="16.2" r="1.5" fill="#fde68a"/></svg><span class="wm">Félhomály</span></a><nav aria-label="Fő menü"><a href="index.html" aria-current="page">Főoldal</a><a href="kritikak/index.html">Kritikák</a><a href="filmek/index.html">Filmek 2026</a><a href="rolunk/index.html">Rólunk</a></nav></div></header>
+<main id="tartalom">
+<section class="h-hero" aria-labelledby="kiemelt"><img class="bgimg" src="images/doom-hero.jpg" alt="" style="object-position:62% 40%"><div class="h-hero-in"><div>
+<p class="kicker">Legfrissebb kritika · 2026. december 22.</p>
+<h1 id="kiemelt">Bosszúállók: Doomsday</h1><p class="deck">Egy túlélő film, amelynek a gonoszát kirúgták, mégis kiküzdötte magát a romok közül. Szigorú, rajongói elfogultságtól megtisztított kritika háttérrel, képregényes párhuzamokkal és a folytatás nyomaival.</p>
+<div class="acts"><a class="btn pri" href="kritikak/avengers-doomsday/index.html">Elolvasom a kritikát</a><a class="btn sec" href="filmek/avengers-doomsday/index.html">Filmadatlap</a></div>
+</div><div class="scorebox" aria-label="Ítélet: 7,2 a 10-ből"><svg viewBox="0 0 120 120" width="78" height="78" data-score="7.2" aria-hidden="true"><defs><linearGradient id="vg7278"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#fbbf24"/></linearGradient></defs><circle cx="60" cy="60" r="52" fill="none" stroke="#232a36" stroke-width="9"/><circle class="ring" cx="60" cy="60" r="52" fill="none" stroke="url(#vg7278)" stroke-width="9" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="326.7" stroke-dashoffset="91.5"/><text x="60" y="68" text-anchor="middle" fill="#e5e7eb" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="34">7,2</text></svg><div><div class="lbl">A mi ítéletünk</div><div class="word">Közepes, túlélő film</div></div></div></div></section>
+<section class="sec alt"><div class="container">
+<div class="sec-head"><div><h2>Hamarosan a Félhomályon</h2><p>Ezeket már láttuk, a kritika készül.</p></div>
+<a class="more-link" href="filmek/index.html#allapot=hamarosan">Mind a 11</a></div>
+<div class="rail"><a class="fcard" href="filmek/digger/index.html" data-allapot="hamarosan" data-gy="drama" data-datum="2026-10-02" data-cim="Digger" data-pont=""><div class="poster" style="--h:18"><span class="p-mono" aria-hidden="true">D</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Digger</span></div><div class="fc-body"><h3 class="fc-title">Digger</h3><div class="fc-meta">2026. október 2.</div></div></a><a class="fcard" href="filmek/rolling-loud/index.html" data-allapot="hamarosan" data-gy="vigjatek" data-datum="2026-10-02" data-cim="Rolling Loud" data-pont=""><div class="poster" style="--h:275"><span class="p-mono" aria-hidden="true">R</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Rolling Loud</span><span class="p-orig">Rolling Loud: The Movie</span></div><div class="fc-body"><h3 class="fc-title">Rolling Loud</h3><div class="fc-meta">2026. október 2.</div></div></a><a class="fcard" href="filmek/prerifarkas-visszavag/index.html" data-allapot="hamarosan" data-gy="animacio vigjatek" data-datum="2026-08-28" data-cim="Prérifarkas visszavág" data-pont=""><div class="poster" style="--h:28"><span class="p-mono" aria-hidden="true">P</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Prérifarkas visszavág</span><span class="p-orig">Coyote vs. Acme</span></div><div class="fc-body"><h3 class="fc-title">Prérifarkas visszavág</h3><div class="fc-meta">2026. augusztus 28.</div></div></a><a class="fcard" href="filmek/pokember-vadonatuj-nap/index.html" data-allapot="hamarosan" data-gy="kepregeny folytatas" data-datum="2026-07-31" data-cim="Pókember: Vadonatúj nap" data-pont=""><div class="poster" style="--h:0"><span class="p-mono" aria-hidden="true">P</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Pókember: Vadonatúj nap</span><span class="p-orig">Spider-Man: Brand New Day</span></div><div class="fc-body"><h3 class="fc-title">Pókember: Vadonatúj nap</h3><div class="fc-meta">2026. július 31.</div></div></a><a class="fcard" href="filmek/odusszeia/index.html" data-allapot="hamarosan" data-gy="scifi drama" data-datum="2026-07-17" data-cim="Odüsszeia" data-pont=""><div class="poster" style="--h:36"><span class="p-mono" aria-hidden="true">O</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Odüsszeia</span><span class="p-orig">The Odyssey</span></div><div class="fc-body"><h3 class="fc-title">Odüsszeia</h3><div class="fc-meta">2026. július 17.</div></div></a><a class="fcard" href="filmek/minyonok-es-szornyek/index.html" data-allapot="hamarosan" data-gy="animacio folytatas" data-datum="2026-07-01" data-cim="Minyonok és szörnyek" data-pont=""><div class="poster" style="--h:50"><span class="p-mono" aria-hidden="true">M</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Minyonok és szörnyek</span><span class="p-orig">Minions &amp; Monsters</span></div><div class="fc-body"><h3 class="fc-title">Minyonok és szörnyek</h3><div class="fc-meta">2026. július 1.</div></div></a><a class="fcard" href="filmek/supergirl/index.html" data-allapot="hamarosan" data-gy="kepregeny" data-datum="2026-06-26" data-cim="Supergirl" data-pont=""><div class="poster" style="--h:215"><span class="p-mono" aria-hidden="true">S</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Supergirl</span></div><div class="fc-body"><h3 class="fc-title">Supergirl</h3><div class="fc-meta">2026. június 26.</div></div></a><a class="fcard" href="filmek/toy-story-5/index.html" data-allapot="hamarosan" data-gy="animacio folytatas" data-datum="2026-06-19" data-cim="Toy Story 5" data-pont=""><div class="poster" style="--h:205"><span class="p-mono" aria-hidden="true">T</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Toy Story 5</span></div><div class="fc-body"><h3 class="fc-title">Toy Story 5</h3><div class="fc-meta">2026. június 19.</div></div></a><a class="fcard" href="filmek/a-mandalori-es-grogu/index.html" data-allapot="hamarosan" data-gy="scifi folytatas" data-datum="2026-05-22" data-cim="A mandalóri és Grogu" data-pont=""><div class="poster" style="--h:190"><span class="p-mono" aria-hidden="true">A</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">A mandalóri és Grogu</span><span class="p-orig">The Mandalorian and Grogu</span></div><div class="fc-body"><h3 class="fc-title">A mandalóri és Grogu</h3><div class="fc-meta">2026. május 22.</div></div></a><a class="fcard" href="filmek/birkakrimi/index.html" data-allapot="hamarosan" data-gy="vigjatek animacio" data-datum="2026-05-08" data-cim="Birkakrimi" data-pont=""><div class="poster" style="--h:95"><span class="p-mono" aria-hidden="true">B</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">Birkakrimi</span><span class="p-orig">The Sheep Detectives</span></div><div class="fc-body"><h3 class="fc-title">Birkakrimi</h3><div class="fc-meta">2026. május 8.</div></div></a><a class="fcard" href="filmek/project-hail-mary/index.html" data-allapot="hamarosan" data-gy="scifi" data-datum="2026-03-20" data-cim="A Hail Mary-küldetés" data-pont=""><div class="poster" style="--h:42"><span class="p-mono" aria-hidden="true">A</span><span class="badge hamarosan">Hamarosan</span><span class="p-title">A Hail Mary-küldetés</span><span class="p-orig">Project Hail Mary</span></div><div class="fc-body"><h3 class="fc-title">A Hail Mary-küldetés</h3><div class="fc-meta">2026. március 20.</div></div></a></div></div></section>
+<section class="sec"><div class="container">
+<div class="sec-head"><div><h2>2026 a Félhomályban</h2><p>Az év filmjei, amelyekről kritika jelenik meg nálunk.</p></div></div>
+<div class="stats-strip">
+<a class="stat" href="filmek/index.html"><strong>33</strong><span>film a listán</span></a>
+<a class="stat e" href="kritikak/index.html"><strong>1</strong><span>megjelent kritika</span></a>
+<a class="stat g" href="filmek/index.html#allapot=hamarosan"><strong>11</strong><span>készülő kritika</span></a>
+<a class="stat" href="filmek/index.html#allapot=tervben"><strong>21</strong><span>tervben</span></a>
+</div></div></section>
+<section class="sec alt"><div class="container">
+<div class="sec-head"><div><h2>Gyűjtemények</h2><p>Böngéssz műfaj és téma szerint.</p></div><a class="more-link" href="filmek/index.html">Teljes filmlista</a></div>
+<div class="tiles-g"><a class="gtile" style="--h:152" href="filmek/index.html#gyujtemeny=kepregeny"><b>Képregény-adaptációk</b><span>4 film</span></a><a class="gtile" style="--h:42" href="filmek/index.html#gyujtemeny=scifi"><b>Sci-fi és kaland</b><span>8 film</span></a><a class="gtile" style="--h:205" href="filmek/index.html#gyujtemeny=animacio"><b>Animáció</b><span>9 film</span></a><a class="gtile" style="--h:350" href="filmek/index.html#gyujtemeny=horror"><b>Horror és thriller</b><span>6 film</span></a><a class="gtile" style="--h:8" href="filmek/index.html#gyujtemeny=magyar"><b>Magyar filmek</b><span>3 film</span></a><a class="gtile" style="--h:265" href="filmek/index.html#gyujtemeny=drama"><b>Dráma és életrajz</b><span>6 film</span></a><a class="gtile" style="--h:95" href="filmek/index.html#gyujtemeny=vigjatek"><b>Vígjáték</b><span>6 film</span></a><a class="gtile" style="--h:30" href="filmek/index.html#gyujtemeny=folytatas"><b>Folytatások és visszatekintések</b><span>15 film</span></a></div></div></section>
+<section class="sec"><div class="container"><div class="sec-head"><div>
+<p class="kicker">A Félhomályról</p><h2>Kritika, nem szerelmeslevél</h2>
+<p>Minden filmet ugyanazzal a mércével nézünk: mit akart, mit ért el, és mit mond róla a kritika és a közönség. Spoilerek csak figyelmeztetés után.</p></div>
+<a class="more-link" href="rolunk/index.html">Hogyan pontozunk?</a></div></div></section>
+</main>
+<footer class="foot"><div class="foot-in"><span class="foot-brand"><svg class="" width="22" height="22" viewBox="0 0 40 40" aria-hidden="true"><defs>
+<linearGradient id="fl2G" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6f1e7"/><stop offset=".7" stop-color="#efe3c4"/><stop offset="1" stop-color="#e8b85a"/></linearGradient>
+<linearGradient id="fl2S" x1="0" y1="0" x2="1" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<g id="fl2St" fill="url(#fl2G)"><path d="M2 0h4.2l-4 6h-4.2z"/><path d="M10 0h4.2l-4 6h-4.2z"/><path d="M18 0h4.2l-4 6h-4.2z"/><path d="M26 0h4.2l-4 6h-4.2z"/><path d="M34 0h4.2l-4 6h-4.2z"/><path d="M42 0h4.2l-4 6h-4.2z"/></g></defs>
+<rect x="4" y="17" width="32" height="19" rx="2.6" fill="#141920" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/>
+<svg x="4" y="17" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" fill="#0b0d10"/><use href="#fl2St" transform="translate(-1 0)"/></svg>
+<path d="M9 28.5h13M9 32h8" stroke="#10b981" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="4" y="17" width="32" height="19" rx="2.6" fill="url(#fl2S)"/>
+<g class="arm"><svg x="4" y="9.5" width="32" height="6" viewBox="0 0 32 6" overflow="hidden"><rect width="32" height="6" rx="1.2" fill="#0b0d10"/><use href="#fl2St" transform="translate(3 0)"/></svg>
+<rect x="4" y="9.5" width="32" height="6" rx="1.2" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/></g>
+<circle cx="6.2" cy="16.2" r="1.5" fill="#fde68a"/></svg><b>FÉLHOMÁLY</b> · filmes és fandom magazin</span><nav aria-label="Lábléc"><a href="index.html">Főoldal</a><a href="kritikak/index.html">Kritikák</a><a href="filmek/index.html">Filmek 2026</a><a href="rolunk/index.html">Rólunk</a><a href="feed.xml">RSS</a></nav><small>A filmek és képregények szereplői jogtulajdonosaik védjegyei. A plakátok és illusztrációk saját készítésűek, a felhasznált képek forrását a cikkek jelölik. © 2026 Félhomály</small></div></footer>
+<script src="assets/felhomaly.js" defer></script>
 </body>
 </html>
