@@ -214,3 +214,41 @@ img{max-width:100%}
 /* ---------- Kritikaoldal javítások ---------- */
 .toc li{flex:none}
 .spoiler-gate button{font-family:var(--head)}
+
+/* ---------- Magyar és eredeti cím együtt ---------- */
+.fc-orig{font:12.5px/1.35 var(--head);color:#8b93a1;margin-top:2px}
+.k-orig{font:14px/1.4 var(--head);color:var(--mute);margin-top:-4px}
+.orig-line{font:500 15px/1.4 var(--head);color:#cbd5e1;margin:-6px 0 16px;letter-spacing:.01em}
+.orig-line i{font-style:normal;color:#fff}
+.facts small{color:var(--mute)}
+
+/* ---------- Évcímkék ---------- */
+.chip small{margin-left:7px;font-size:11.5px;opacity:.62;font-weight:500}
+.chip[aria-pressed="true"] small{opacity:.8}
+.evsor{display:flex;gap:10px;flex-wrap:wrap}
+.evpill{text-decoration:none;display:flex;flex-direction:column;gap:2px;min-width:104px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-family:var(--head);transition:border-color .2s,transform .2s}
+.evpill b{font-size:22px;letter-spacing:-.01em;color:#fff}
+.evpill span{font-size:12.5px;color:var(--mute)}
+.evpill:hover{border-color:var(--emerald);transform:translateY(-2px)}
+.sec-head .evsor{margin-top:4px}
+
+/* A [hidden] mindig rejtsen (a .fcard display:block felülírta, ezért a szűrők nem tüntették el a kártyákat) */
+[hidden]{display:none!important}
+.empty{padding:34px 22px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+
+/* ---------- Kombinálható szűrők ---------- */
+.search{display:block;max-width:640px}
+.search input{width:100%;box-sizing:border-box;font:15px var(--head);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.search input:focus{outline:none;border-color:var(--emerald)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.chip.nulla{opacity:.45}
+.gym{display:inline-flex;align-items:center;gap:6px;color:var(--mute);font-size:13px;margin-left:6px;padding-left:10px;border-left:1px solid var(--line)}
+.gym .chip{padding:6px 10px;font-size:13px}
+.filter-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:4px}
+.filter-foot .count-note{margin:0}
+.aktiv{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font:500 13px var(--head);color:var(--ink);background:#1b2230;border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer}
+.pill:hover{border-color:var(--emerald)}
+.chip.reset{color:var(--gold-soft);border-color:#4a3a1a}
+.p-title.p-hosszu{font-size:clamp(16px,1.55vw,20px)}
+@media (max-width:640px){.p-title.p-hosszu{font-size:14.5px}}
