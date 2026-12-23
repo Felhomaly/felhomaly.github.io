@@ -61,7 +61,8 @@
 
   const apply = () => {
     let n = 0;
-    cards.forEach(c => { const j = ok(c); c.hidden = !j; if (j) n++; });
+    const show = (el, on) => { if (!el) return; el.hidden = !on; el.style.display = on ? '' : 'none'; };
+    cards.forEach(c => { const j = ok(c); show(c, j); if (j) n++; });
     const r = S.rend;
     cards.sort((a, b) => r === 'cim' ? a.dataset.cim.localeCompare(b.dataset.cim, 'hu')
       : r === 'pont' ? (parseFloat(b.dataset.pont || -1) - parseFloat(a.dataset.pont || -1)) || a.dataset.datum.localeCompare(b.dataset.datum)
@@ -82,7 +83,7 @@
         b.classList.toggle('nulla', !db && !on);
       }
     });
-    const gymBox = $('.gym'); if (gymBox) gymBox.hidden = S.gyujtemeny.size < 2;
+    show($('.gym'), S.gyujtemeny.size >= 2);
     if (note) note.textContent = `${n} film` + (n !== cards.length ? ` a ${cards.length}-ból` : '');
     // aktív szűrők
     const akt = [];
@@ -90,9 +91,9 @@
     if (S.pont) akt.push(['pont', S.pont, `${String(S.pont)}+ pont`]);
     if (S.q) akt.push(['q', S.q, `„${S.q}”`]);
     if (aktivBox) aktivBox.innerHTML = akt.map(([k, v, t]) => `<button type="button" class="pill" data-ki="${k}" data-kv="${v}" title="Szűrő eltávolítása">${t.replace(/[<&]/g, '')} ×</button>`).join('');
-    if (reset) reset.hidden = akt.length === 0;
+    show(reset, akt.length > 0);
     if (empty) {
-      empty.hidden = n > 0;
+      show(empty, n === 0);
       const csakEv = S.ev.size === 1 && !cards.some(c => S.ev.has(c.dataset.ev));
       const gomb = csakEv && document.querySelector(`[data-f="ev"][data-v="${[...S.ev][0]}"]`);
       empty.textContent = gomb ? gomb.dataset.ures : empty.dataset.alap;
