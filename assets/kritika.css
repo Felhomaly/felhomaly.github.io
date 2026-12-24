@@ -135,3 +135,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:10px;line-height:1.45}
 .hero-art .noimg{position:absolute;inset:0;background:radial-gradient(60% 80% at 60% 40%,hsla(var(--h,152),70%,40%,.45),transparent 60%),radial-gradient(50% 70% at 85% 50%,rgba(217,119,6,.3),transparent 60%),#07090c}
 .spoiler:not(.open) .spoiler-body{min-height:280px}
 .spoiler+h2,.spoiler+*{clear:both}
+
+.art.allo .frame{aspect-ratio:auto;max-width:400px;margin:0 auto}
+.art.allo .frame img{position:static;width:100%;height:auto}
+.art.allo figcaption{max-width:400px;margin-left:auto;margin-right:auto}
