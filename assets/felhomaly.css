@@ -256,3 +256,7 @@ img{max-width:100%}
 .chip.reset{color:var(--gold-soft);border-color:#4a3a1a}
 .p-title.p-hosszu{font-size:clamp(16px,1.55vw,20px)}
 @media (max-width:640px){.p-title.p-hosszu{font-size:14.5px}}
+
+/* saját poszterkép: a plakáton már rajta a cím, ezért a ráírt cím csak képernyőolvasónak marad */
+.poster.sajat-poszter::before{opacity:0}
+.poster.sajat-poszter .p-title,.poster.sajat-poszter .p-orig{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
