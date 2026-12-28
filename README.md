@@ -1,3 +1,3 @@
 # Félhomály
 
-Filmes és fandom magazin: https://felhomaly.github.io
+Filmes magazin: https://felhomaly.github.io
